@@ -1,0 +1,912 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PasarVolt | Marketplace Elektronik Demo POC</title>
+  <meta name="description" content="Katalog marketplace produk elektronik statis untuk uji SYNCHRO Crawler dan Insight AI harga atas dan harga bawah.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/marketplace.css">
+  
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Lewati ke konten utama</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand-group">
+        <a href="index.html" class="brand-mark">PasarVolt</a>
+        <span class="demo-tag">Data Demo POC</span>
+      </div>
+      <button type="button" id="theme-toggle" class="btn btn-outline" aria-pressed="false">
+        <span class="theme-icon" aria-hidden="true"></span>
+        <span class="theme-label">Mode Gelap</span>
+      </button>
+    </div>
+    <nav class="cat-nav" aria-label="Kategori produk elektronik">
+      <div class="container">
+        <ul class="cat-list">
+          <li><a class="cat-link" href="index.html" aria-current="page">Semua Produk (24)</a></li><li><a class="cat-link" href="kategori/televisi-audio.html">Televisi &amp; Audio</a></li><li><a class="cat-link" href="kategori/pendingin-ruangan.html">Pendingin Ruangan</a></li><li><a class="cat-link" href="kategori/peralatan-dapur.html">Peralatan Dapur</a></li><li><a class="cat-link" href="kategori/mesin-cuci-kulkas.html">Mesin Cuci &amp; Kulkas</a></li><li><a class="cat-link" href="kategori/laptop-komputasi.html">Laptop &amp; Komputasi</a></li><li><a class="cat-link" href="kategori/aksesori-kelistrikan.html">Aksesori &amp; Kelistrikan</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+  <main id="main-content" class="container main-content" tabindex="-1">
+    <section class="page-intro">
+      <div>
+        <h1 class="page-title">Katalog Harga Elektronik PasarVolt</h1>
+        <p class="page-subtitle">Perbandingan harga pasar dari 5 penjual terverifikasi pada setiap produk elektronik. Seluruh atribut, spesifikasi, dan harga tertulis langsung dalam HTML statis untuk pengujian crawler dan analitik harga atas serta harga bawah.</p>
+      </div>
+      <div class="crawler-meta" aria-label="Berkas indeks untuk crawler">
+        <a class="meta-link" href="sitemap.xml">sitemap.xml (31 URL)</a>
+        <a class="meta-link" href="catalog-index.json">catalog-index.json</a>
+      </div>
+    </section>
+
+    <noscript>
+      <p class="noscript-note">Mode HTML statis aktif. Klik kategori di bagian atas atau buka nama produk langsung untuk melihat perbandingan harga penjual.</p>
+    </noscript>
+
+    <form id="mp-filter-form" class="filter-bar" role="search" aria-label="Filter katalog marketplace">
+      <div class="field field-search">
+        <label for="mp-search" class="field-label">Cari produk atau MPN</label>
+        <input type="search" id="mp-search" class="control" placeholder="Contoh: Smart TV, AC Inverter, atau LP-TV43UHD">
+      </div>
+      <div class="field">
+        <label for="mp-category" class="field-label">Kategori</label>
+        <select id="mp-category" class="control">
+          <option value="ALL">Semua kategori</option>
+          <option value="televisi-audio">Televisi &amp; Audio</option><option value="pendingin-ruangan">Pendingin Ruangan</option><option value="peralatan-dapur">Peralatan Dapur</option><option value="mesin-cuci-kulkas">Mesin Cuci &amp; Kulkas</option><option value="laptop-komputasi">Laptop &amp; Komputasi</option><option value="aksesori-kelistrikan">Aksesori &amp; Kelistrikan</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="mp-sort" class="field-label">Urutkan</label>
+        <select id="mp-sort" class="control">
+          <option value="nama_asc">Nama produk (A ke Z)</option>
+          <option value="min_asc">Harga bawah terendah</option>
+          <option value="max_desc">Harga atas tertinggi</option>
+          <option value="spread_desc">Rentang harga terlebar</option>
+        </select>
+      </div>
+      <div class="field">
+        <button type="button" id="mp-reset" class="btn btn-outline">Reset filter</button>
+      </div>
+    </form>
+
+    <p id="mp-count" class="result-count" aria-live="polite">Menampilkan 24 dari 24 produk elektronik.</p>
+
+    <section id="mp-empty" class="empty-state" hidden>
+      <p class="empty-title">Produk tidak ditemukan pada katalog demo ini.</p>
+      <p class="empty-desc">Periksa kembali kata kunci pencarian atau pilih ulang kategori produk.</p>
+      <button type="button" id="mp-empty-reset" class="btn btn-primary">Reset semua filter</button>
+    </section>
+
+    <section id="product-grid" class="product-grid" aria-label="Daftar produk elektronik">
+      <article class="product-card"
+               data-card-mpn="LP-TV32HD"
+               data-name="Smart TV LED 32 Inci HD"
+               data-brand="LayarPrima"
+               data-category-slug="televisi-audio"
+               data-price-min="2035000"
+               data-price-max="2455000"
+               data-spread="420000"
+               data-search-text="Smart TV LED 32 Inci HD LP-TV32HD LayarPrima Televisi &amp; Audio 55 Watt, Resolusi 1366x768">
+        <div>
+          <div class="card-meta-row">
+            <span class="card-cat">Televisi &amp; Audio</span>
+            <span class="mpn-pill">LP-TV32HD</span>
+          </div>
+          <h2 class="card-title"><a href="produk/smart-tv-led-32-inci-hd-layarprima.html">Smart TV LED 32 Inci HD</a></h2>
+          <p class="card-spec-line">LayarPrima | 55 Watt, Resolusi 1366x768</p>
+        </div>
+        <div>
+          <div class="price-band">
+            <div>
+              <span class="price-col-label">Harga Bawah</span>
+              <span class="price-col-val price-col-low mono-num" data-min-price="2035000">Rp 2.035.000</span>
+            </div>
+            <div>
+              <span class="price-col-label">Harga Atas</span>
+              <span class="price-col-val mono-num" data-max-price="2455000">Rp 2.455.000</span>
+            </div>
+          </div>
+          <div class="card-footer-row" style="margin-top:0.75rem">
+            <span class="seller-count">5 penjual aktif</span>
+            <a class="btn btn-outline" href="produk/smart-tv-led-32-inci-hd-layarprima.html">Bandingkan harga</a>
+          </div>
+        </div>
+      </article>
+      <article class="product-card"
+               data-card-mpn="LP-TV43UHD"
+               data-name="Smart TV LED 43 Inci 4K UHD"
+               data-brand="LayarPrima"
+               data-category-slug="televisi-audio"
+               data-price-min="3860000"
+               data-price-max="4650000"
+               data-spread="790000"
+               data-search-text="Smart TV LED 43 Inci 4K UHD LP-TV43UHD LayarPrima Televisi &amp; Audio 85 Watt, Resolusi 3840x2160 HDR10">
+        <div>
+          <div class="card-meta-row">
+            <span class="card-cat">Televisi &amp; Audio</span>
+            <span class="mpn-pill">LP-TV43UHD</span>
+          </div>
+          <h2 class="card-title"><a href="produk/smart-tv-led-43-inci-4k-uhd-layarprima.html">Smart TV LED 43 Inci 4K UHD</a></h2>
+          <p class="card-spec-line">LayarPrima | 85 Watt, Resolusi 3840x2160 HDR10</p>
+        </div>
+        <div>
+          <div class="price-band">
+            <div>
+              <span class="price-col-label">Harga Bawah</span>
+              <span class="price-col-val price-col-low mono-num" data-min-price="3860000">Rp 3.860.000</span>
+            </div>
+            <div>
+              <span class="price-col-label">Harga Atas</span>
+              <span class="price-col-val mono-num" data-max-price="4650000">Rp 4.650.000</span>
+            </div>
+          </div>
+          <div class="card-footer-row" style="margin-top:0.75rem">
+            <span class="seller-count">5 penjual aktif</span>
+            <a class="btn btn-outline" href="produk/smart-tv-led-43-inci-4k-uhd-layarprima.html">Bandingkan harga</a>
+          </div>
+        </div>
+      </article>
+      <article class="product-card"
+               data-card-mpn="NT-TV55HDR"
+               data-name="Smart TV LED 55 Inci 4K HDR"
+               data-brand="NusaTech"
+               data-category-slug="televisi-audio"
+               data-price-min="6165000"
+               data-price-max="7435000"
+               data-spread="1270000"
+               data-search-text="Smart TV LED 55 Inci 4K HDR NT-TV55HDR NusaTech Televisi &amp; Audio 125 Watt, 4K HDR Dolby Audio">
+        <div>
+          <div class="card-meta-row">
+            <span class="card-cat">Televisi &amp; Audio</span>
+            <span class="mpn-pill">NT-TV55HDR</span>
+          </div>
+          <h2 class="card-title"><a href="produk/smart-tv-led-55-inci-4k-hdr-nusatech.html">Smart TV LED 55 Inci 4K HDR</a></h2>
+          <p class="card-spec-line">NusaTech | 125 Watt, 4K HDR Dolby Audio</p>
+        </div>
+        <div>
+          <div class="price-band">
+            <div>
+              <span class="price-col-label">Harga Bawah</span>
+              <span class="price-col-val price-col-low mono-num" data-min-price="6165000">Rp 6.165.000</span>
+            </div>
+            <div>
+              <span class="price-col-label">Harga Atas</span>
+              <span class="price-col-val mono-num" data-max-price="7435000">Rp 7.435.000</span>
+            </div>
+          </div>
+          <div class="card-footer-row" style="margin-top:0.75rem">
+            <span class="seller-count">5 penjual aktif</span>
+            <a class="btn btn-outline" href="produk/smart-tv-led-55-inci-4k-hdr-nusatech.html">Bandingkan harga</a>
+          </div>
+        </div>
+      </article>
+      <article class="product-card"
+               data-card-mpn="AP-SB210W"
+               data-name="Soundbar Bluetooth 2.1 Subwoofer"
+               data-brand="ArusPro"
+               data-category-slug="televisi-audio"
+               data-price-min="1370000"
+               data-price-max="1650000"
+               data-spread="280000"
+               data-search-text="Soundbar Bluetooth 2.1 Subwoofer AP-SB210W ArusPro Televisi &amp; Audio 120 Watt RMS, HDMI ARC + BT 5.3">
+        <div>
+          <div class="card-meta-row">
+            <span class="card-cat">Televisi &amp; Audio</span>
+            <span class="mpn-pill">AP-SB210W</span>
+          </div>
+          <h2 class="card-title"><a href="produk/soundbar-bluetooth-21-subwoofer-aruspro.html">Soundbar Bluetooth 2.1 Subwoofer</a></h2>
+          <p class="card-spec-line">ArusPro | 120 Watt RMS, HDMI ARC + BT 5.3</p>
+        </div>
+        <div>
+          <div class="price-band">
+            <div>
+              <span class="price-col-label">Harga Bawah</span>
+              <span class="price-col-val price-col-low mono-num" data-min-price="1370000">Rp 1.370.000</span>
+            </div>
+            <div>
+              <span class="price-col-label">Harga Atas</span>
+              <span class="price-col-val mono-num" data-max-price="1650000">Rp 1.650.000</span>
+            </div>
+          </div>
+          <div class="card-footer-row" style="margin-top:0.75rem">
+            <span class="seller-count">5 penjual aktif</span>
+            <a class="btn btn-outline" href="produk/soundbar-bluetooth-21-subwoofer-aruspro.html">Bandingkan harga</a>
+          </div>
+        </div>
+      </article>
+      <article class="product-card"
+               data-card-mpn="DJ-AC05STD"
+               data-name="AC Split Standar 0.5 PK"
+               data-brand="DinginJaya"
+               data-category-slug="pendingin-ruangan"
+               data-price-min="2745000"
+               data-price-max="3305000"
+               data-spread="560000"
+               data-search-text="AC Split Standar 0.5 PK DJ-AC05STD DinginJaya Pendingin Ruangan 390 Watt, 5.000 BTU/h, R32">
+        <div>
+          <div class="card-meta-row">
+            <span class="card-cat">Pendingin Ruangan</span>
+            <span class="mpn-pill">DJ-AC05STD</span>
+          </div>
+          <h2 class="card-title"><a href="produk/ac-split-standar-05-pk-dinginjaya.html">AC Split Standar 0.5 PK</a></h2>
+          <p class="card-spec-line">DinginJaya | 390 Watt, 5.000 BTU/h, R32</p>
+        </div>
+        <div>
+          <div class="price-band">
+            <div>
+              <span class="price-col-label">Harga Bawah</span>
+              <span class="price-col-val price-col-low mono-num" data-min-price="2745000">Rp 2.745.000</span>
+            </div>
+            <div>
+              <span class="price-col-label">Harga Atas</span>
+              <span class="price-col-val mono-num" data-max-price="3305000">Rp 3.305.000</span>
+            </div>
+          </div>
+          <div class="card-footer-row" style="margin-top:0.75rem">
+            <span class="seller-count">5 penjual aktif</span>
+            <a class="btn btn-outline" href="produk/ac-split-standar-05-pk-dinginjaya.html">Bandingkan harga</a>
+          </div>
+        </div>
+      </article>
+      <article class="product-card"
+               data-card-mpn="DJ-AC10INV"
+               data-name="AC Split Inverter 1 PK Hemat Daya"
+               data-brand="DinginJaya"
+               data-category-slug="pendingin-ruangan"
+               data-price-min="4095000"
+               data-price-max="4940000"
+               data-spread="845000"
+               data-search-text="AC Split Inverter 1 PK Hemat Daya DJ-AC10INV DinginJaya Pendingin Ruangan 660 Watt, 9.000 BTU/h Inverter">
+        <div>
+          <div class="card-meta-row">
+            <span class="card-cat">Pendingin Ruangan</span>
+            <span class="mpn-pill">DJ-AC10INV</span>
+          </div>
+          <h2 class="card-title"><a href="produk/ac-split-inverter-1-pk-hemat-daya-dinginjaya.html">AC Split Inverter 1 PK Hemat Daya</a></h2>
+          <p class="card-spec-line">DinginJaya | 660 Watt, 9.000 BTU/h Inverter</p>
+        </div>
+        <div>
+          <div class="price-band">
+            <div>
+              <span class="price-col-label">Harga Bawah</span>
+              <span class="price-col-val price-col-low mono-num" data-min-price="4095000">Rp 4.095.000</span>
+            </div>
+            <div>
+              <span class="price-col-label">Harga Atas</span>
+              <span class="price-col-val mono-num" data-max-price="4940000">Rp 4.940.000</span>
+            </div>
+          </div>
+          <div class="card-footer-row" style="margin-top:0.75rem">
+            <span class="seller-count">5 penjual aktif</span>
+            <a class="btn btn-outline" href="produk/ac-split-inverter-1-pk-hemat-daya-dinginjaya.html">Bandingkan harga</a>
+          </div>
+        </div>
+      </article>
+      <article class="product-card"
+               data-card-mpn="KH-COOL10L"
+               data-name="Air Cooler Portable Tangki 10L"
+               data-brand="KaryaHome"
+               data-category-slug="pendingin-ruangan"
+               data-price-min="1155000"
+               data-price-max="1395000"
+               data-spread="240000"
+               data-search-text="Air Cooler Portable Tangki 10L KH-COOL10L KaryaHome Pendingin Ruangan 65 Watt, Tangki 10 Liter, Ionizer">
+        <div>
+          <div class="card-meta-row">
+            <span class="card-cat">Pendingin Ruangan</span>
+            <span class="mpn-pill">KH-COOL10L</span>
+          </div>
+          <h2 class="card-title"><a href="produk/air-cooler-portable-tangki-10l-karyahome.html">Air Cooler Portable Tangki 10L</a></h2>
+          <p class="card-spec-line">KaryaHome | 65 Watt, Tangki 10 Liter, Ionizer</p>
+        </div>
+        <div>
+          <div class="price-band">
+            <div>
+              <span class="price-col-label">Harga Bawah</span>
+              <span class="price-col-val price-col-low mono-num" data-min-price="1155000">Rp 1.155.000</span>
+            </div>
+            <div>
+              <span class="price-col-label">Harga Atas</span>
+              <span class="price-col-val mono-num" data-max-price="1395000">Rp 1.395.000</span>
+            </div>
+          </div>
+          <div class="card-footer-row" style="margin-top:0.75rem">
+            <span class="seller-count">5 penjual aktif</span>
+            <a class="btn btn-outline" href="produk/air-cooler-portable-tangki-10l-karyahome.html">Bandingkan harga</a>
+          </div>
+        </div>
+      </article>
+      <article class="product-card"
+               data-card-mpn="KH-FAN16R"
+               data-name="Kipas Angin Berdiri 16 Inci Remote"
+               data-brand="KaryaHome"
+               data-category-slug="pendingin-ruangan"
+               data-price-min="430000"
+               data-price-max="515000"
+               data-spread="85000"
+               data-search-text="Kipas Angin Berdiri 16 Inci Remote KH-FAN16R KaryaHome Pendingin Ruangan 45 Watt, 3 Kecepatan + Timer">
+        <div>
+          <div class="card-meta-row">
+            <span class="card-cat">Pendingin Ruangan</span>
+            <span class="mpn-pill">KH-FAN16R</span>
+          </div>
+          <h2 class="card-title"><a href="produk/kipas-angin-berdiri-16-inci-remote-karyahome.html">Kipas Angin Berdiri 16 Inci Remote</a></h2>
+          <p class="card-spec-line">KaryaHome | 45 Watt, 3 Kecepatan + Timer</p>
+        </div>
+        <div>
+          <div class="price-band">
+            <div>
+              <span class="price-col-label">Harga Bawah</span>
+              <span class="price-col-val price-col-low mono-num" data-min-price="430000">Rp 430.000</span>
+            </div>
+            <div>
+              <span class="price-col-label">Harga Atas</span>
+              <span class="price-col-val mono-num" data-max-price="515000">Rp 515.000</span>
+            </div>
+          </div>
+          <div class="card-footer-row" style="margin-top:0.75rem">
+            <span class="seller-count">5 penjual aktif</span>
+            <a class="btn btn-outline" href="produk/kipas-angin-berdiri-16-inci-remote-karyahome.html">Bandingkan harga</a>
+          </div>
+        </div>
+      </article>
+      <article class="product-card"
+               data-card-mpn="KH-RC18DIG"
+               data-name="Rice Cooker Digital 1.8 Liter"
+               data-brand="KaryaHome"
+               data-category-slug="peralatan-dapur"
+               data-price-min="600000"
+               data-price-max="720000"
+               data-spread="120000"
+               data-search-text="Rice Cooker Digital 1.8 Liter KH-RC18DIG KaryaHome Peralatan Dapur 400 Watt Masak / 48 Watt Hangat">
+        <div>
+          <div class="card-meta-row">
+            <span class="card-cat">Peralatan Dapur</span>
+            <span class="mpn-pill">KH-RC18DIG</span>
+          </div>
+          <h2 class="card-title"><a href="produk/rice-cooker-digital-18-liter-karyahome.html">Rice Cooker Digital 1.8 Liter</a></h2>
+          <p class="card-spec-line">KaryaHome | 400 Watt Masak / 48 Watt Hangat</p>
+        </div>
+        <div>
+          <div class="price-band">
+            <div>
+              <span class="price-col-label">Harga Bawah</span>
+              <span class="price-col-val price-col-low mono-num" data-min-price="600000">Rp 600.000</span>
+            </div>
+            <div>
+              <span class="price-col-label">Harga Atas</span>
+              <span class="price-col-val mono-num" data-max-price="720000">Rp 720.000</span>
+            </div>
+          </div>
+          <div class="card-footer-row" style="margin-top:0.75rem">
+            <span class="seller-count">5 penjual aktif</span>
+            <a class="btn btn-outline" href="produk/rice-cooker-digital-18-liter-karyahome.html">Bandingkan harga</a>
+          </div>
+        </div>
+      </article>
+      <article class="product-card"
+               data-card-mpn="KH-DP1800"
+               data-name="Kompor Induksi Satu Tungku 1800W"
+               data-brand="KaryaHome"
+               data-category-slug="peralatan-dapur"
+               data-price-min="685000"
+               data-price-max="825000"
+               data-spread="140000"
+               data-search-text="Kompor Induksi Satu Tungku 1800W KH-DP1800 KaryaHome Peralatan Dapur 200-1800 Watt, 8 Level Suhu">
+        <div>
+          <div class="card-meta-row">
+            <span class="card-cat">Peralatan Dapur</span>
+            <span class="mpn-pill">KH-DP1800</span>
+          </div>
+          <h2 class="card-title"><a href="produk/kompor-induksi-satu-tungku-1800w-karyahome.html">Kompor Induksi Satu Tungku 1800W</a></h2>
+          <p class="card-spec-line">KaryaHome | 200-1800 Watt, 8 Level Suhu</p>
+        </div>
+        <div>
+          <div class="price-band">
+            <div>
+              <span class="price-col-label">Harga Bawah</span>
+              <span class="price-col-val price-col-low mono-num" data-min-price="685000">Rp 685.000</span>
+            </div>
+            <div>
+              <span class="price-col-label">Harga Atas</span>
+              <span class="price-col-val mono-num" data-max-price="825000">Rp 825.000</span>
+            </div>
+          </div>
+          <div class="card-footer-row" style="margin-top:0.75rem">
+            <span class="seller-count">5 penjual aktif</span>
+            <a class="btn btn-outline" href="produk/kompor-induksi-satu-tungku-1800w-karyahome.html">Bandingkan harga</a>
+          </div>
+        </div>
+      </article>
+      <article class="product-card"
+               data-card-mpn="KH-MW20DIG"
+               data-name="Microwave Oven 20 Liter Digital"
+               data-brand="KaryaHome"
+               data-category-slug="peralatan-dapur"
+               data-price-min="1285000"
+               data-price-max="1545000"
+               data-spread="260000"
+               data-search-text="Microwave Oven 20 Liter Digital KH-MW20DIG KaryaHome Peralatan Dapur 700 Watt Output, Kapasitas 20L">
+        <div>
+          <div class="card-meta-row">
+            <span class="card-cat">Peralatan Dapur</span>
+            <span class="mpn-pill">KH-MW20DIG</span>
+          </div>
+          <h2 class="card-title"><a href="produk/microwave-oven-20-liter-digital-karyahome.html">Microwave Oven 20 Liter Digital</a></h2>
+          <p class="card-spec-line">KaryaHome | 700 Watt Output, Kapasitas 20L</p>
+        </div>
+        <div>
+          <div class="price-band">
+            <div>
+              <span class="price-col-label">Harga Bawah</span>
+              <span class="price-col-val price-col-low mono-num" data-min-price="1285000">Rp 1.285.000</span>
+            </div>
+            <div>
+              <span class="price-col-label">Harga Atas</span>
+              <span class="price-col-val mono-num" data-max-price="1545000">Rp 1.545.000</span>
+            </div>
+          </div>
+          <div class="card-footer-row" style="margin-top:0.75rem">
+            <span class="seller-count">5 penjual aktif</span>
+            <a class="btn btn-outline" href="produk/microwave-oven-20-liter-digital-karyahome.html">Bandingkan harga</a>
+          </div>
+        </div>
+      </article>
+      <article class="product-card"
+               data-card-mpn="NT-AF45NS"
+               data-name="Air Fryer 4.5 Liter Non-Stick"
+               data-brand="NusaTech"
+               data-category-slug="peralatan-dapur"
+               data-price-min="865000"
+               data-price-max="1045000"
+               data-spread="180000"
+               data-search-text="Air Fryer 4.5 Liter Non-Stick NT-AF45NS NusaTech Peralatan Dapur 1350 Watt, Suhu 80-200 C">
+        <div>
+          <div class="card-meta-row">
+            <span class="card-cat">Peralatan Dapur</span>
+            <span class="mpn-pill">NT-AF45NS</span>
+          </div>
+          <h2 class="card-title"><a href="produk/air-fryer-45-liter-non-stick-nusatech.html">Air Fryer 4.5 Liter Non-Stick</a></h2>
+          <p class="card-spec-line">NusaTech | 1350 Watt, Suhu 80-200 C</p>
+        </div>
+        <div>
+          <div class="price-band">
+            <div>
+              <span class="price-col-label">Harga Bawah</span>
+              <span class="price-col-val price-col-low mono-num" data-min-price="865000">Rp 865.000</span>
+            </div>
+            <div>
+              <span class="price-col-label">Harga Atas</span>
+              <span class="price-col-val mono-num" data-max-price="1045000">Rp 1.045.000</span>
+            </div>
+          </div>
+          <div class="card-footer-row" style="margin-top:0.75rem">
+            <span class="seller-count">5 penjual aktif</span>
+            <a class="btn btn-outline" href="produk/air-fryer-45-liter-non-stick-nusatech.html">Bandingkan harga</a>
+          </div>
+        </div>
+      </article>
+      <article class="product-card"
+               data-card-mpn="DJ-MK210NF"
+               data-name="Kulkas 2 Pintu No-Frost 210L"
+               data-brand="DinginJaya"
+               data-category-slug="mesin-cuci-kulkas"
+               data-price-min="3220000"
+               data-price-max="3880000"
+               data-spread="660000"
+               data-search-text="Kulkas 2 Pintu No-Frost 210L DJ-MK210NF DinginJaya Mesin Cuci &amp; Kulkas 95 Watt, Kapasitas Bersih 210L">
+        <div>
+          <div class="card-meta-row">
+            <span class="card-cat">Mesin Cuci &amp; Kulkas</span>
+            <span class="mpn-pill">DJ-MK210NF</span>
+          </div>
+          <h2 class="card-title"><a href="produk/kulkas-2-pintu-no-frost-210l-dinginjaya.html">Kulkas 2 Pintu No-Frost 210L</a></h2>
+          <p class="card-spec-line">DinginJaya | 95 Watt, Kapasitas Bersih 210L</p>
+        </div>
+        <div>
+          <div class="price-band">
+            <div>
+              <span class="price-col-label">Harga Bawah</span>
+              <span class="price-col-val price-col-low mono-num" data-min-price="3220000">Rp 3.220.000</span>
+            </div>
+            <div>
+              <span class="price-col-label">Harga Atas</span>
+              <span class="price-col-val mono-num" data-max-price="3880000">Rp 3.880.000</span>
+            </div>
+          </div>
+          <div class="card-footer-row" style="margin-top:0.75rem">
+            <span class="seller-count">5 penjual aktif</span>
+            <a class="btn btn-outline" href="produk/kulkas-2-pintu-no-frost-210l-dinginjaya.html">Bandingkan harga</a>
+          </div>
+        </div>
+      </article>
+      <article class="product-card"
+               data-card-mpn="DJ-MK320I"
+               data-name="Kulkas Inverter 2 Pintu 320L"
+               data-brand="DinginJaya"
+               data-category-slug="mesin-cuci-kulkas"
+               data-price-min="4815000"
+               data-price-max="5800000"
+               data-spread="985000"
+               data-search-text="Kulkas Inverter 2 Pintu 320L DJ-MK320I DinginJaya Mesin Cuci &amp; Kulkas 110 Watt Inverter, 320 Liter">
+        <div>
+          <div class="card-meta-row">
+            <span class="card-cat">Mesin Cuci &amp; Kulkas</span>
+            <span class="mpn-pill">DJ-MK320I</span>
+          </div>
+          <h2 class="card-title"><a href="produk/kulkas-inverter-2-pintu-320l-dinginjaya.html">Kulkas Inverter 2 Pintu 320L</a></h2>
+          <p class="card-spec-line">DinginJaya | 110 Watt Inverter, 320 Liter</p>
+        </div>
+        <div>
+          <div class="price-band">
+            <div>
+              <span class="price-col-label">Harga Bawah</span>
+              <span class="price-col-val price-col-low mono-num" data-min-price="4815000">Rp 4.815.000</span>
+            </div>
+            <div>
+              <span class="price-col-label">Harga Atas</span>
+              <span class="price-col-val mono-num" data-max-price="5800000">Rp 5.800.000</span>
+            </div>
+          </div>
+          <div class="card-footer-row" style="margin-top:0.75rem">
+            <span class="seller-count">5 penjual aktif</span>
+            <a class="btn btn-outline" href="produk/kulkas-inverter-2-pintu-320l-dinginjaya.html">Bandingkan harga</a>
+          </div>
+        </div>
+      </article>
+      <article class="product-card"
+               data-card-mpn="KH-WM8TOP"
+               data-name="Mesin Cuci Top Loading 8 Kg"
+               data-brand="KaryaHome"
+               data-category-slug="mesin-cuci-kulkas"
+               data-price-min="2465000"
+               data-price-max="2975000"
+               data-spread="510000"
+               data-search-text="Mesin Cuci Top Loading 8 Kg KH-WM8TOP KaryaHome Mesin Cuci &amp; Kulkas 340 Watt Cuci, Kapasitas 8 Kg">
+        <div>
+          <div class="card-meta-row">
+            <span class="card-cat">Mesin Cuci &amp; Kulkas</span>
+            <span class="mpn-pill">KH-WM8TOP</span>
+          </div>
+          <h2 class="card-title"><a href="produk/mesin-cuci-top-loading-8-kg-karyahome.html">Mesin Cuci Top Loading 8 Kg</a></h2>
+          <p class="card-spec-line">KaryaHome | 340 Watt Cuci, Kapasitas 8 Kg</p>
+        </div>
+        <div>
+          <div class="price-band">
+            <div>
+              <span class="price-col-label">Harga Bawah</span>
+              <span class="price-col-val price-col-low mono-num" data-min-price="2465000">Rp 2.465.000</span>
+            </div>
+            <div>
+              <span class="price-col-label">Harga Atas</span>
+              <span class="price-col-val mono-num" data-max-price="2975000">Rp 2.975.000</span>
+            </div>
+          </div>
+          <div class="card-footer-row" style="margin-top:0.75rem">
+            <span class="seller-count">5 penjual aktif</span>
+            <a class="btn btn-outline" href="produk/mesin-cuci-top-loading-8-kg-karyahome.html">Bandingkan harga</a>
+          </div>
+        </div>
+      </article>
+      <article class="product-card"
+               data-card-mpn="NT-WM9FRT"
+               data-name="Mesin Cuci Front Loading Inverter 9 Kg"
+               data-brand="NusaTech"
+               data-category-slug="mesin-cuci-kulkas"
+               data-price-min="4950000"
+               data-price-max="5965000"
+               data-spread="1015000"
+               data-search-text="Mesin Cuci Front Loading Inverter 9 Kg NT-WM9FRT NusaTech Mesin Cuci &amp; Kulkas 450 Watt Inverter, 1200 RPM">
+        <div>
+          <div class="card-meta-row">
+            <span class="card-cat">Mesin Cuci &amp; Kulkas</span>
+            <span class="mpn-pill">NT-WM9FRT</span>
+          </div>
+          <h2 class="card-title"><a href="produk/mesin-cuci-front-loading-inverter-9-kg-nusatech.html">Mesin Cuci Front Loading Inverter 9 Kg</a></h2>
+          <p class="card-spec-line">NusaTech | 450 Watt Inverter, 1200 RPM</p>
+        </div>
+        <div>
+          <div class="price-band">
+            <div>
+              <span class="price-col-label">Harga Bawah</span>
+              <span class="price-col-val price-col-low mono-num" data-min-price="4950000">Rp 4.950.000</span>
+            </div>
+            <div>
+              <span class="price-col-label">Harga Atas</span>
+              <span class="price-col-val mono-num" data-max-price="5965000">Rp 5.965.000</span>
+            </div>
+          </div>
+          <div class="card-footer-row" style="margin-top:0.75rem">
+            <span class="seller-count">5 penjual aktif</span>
+            <a class="btn btn-outline" href="produk/mesin-cuci-front-loading-inverter-9-kg-nusatech.html">Bandingkan harga</a>
+          </div>
+        </div>
+      </article>
+      <article class="product-card"
+               data-card-mpn="NT-LP14I5"
+               data-name="Laptop Kerja 14 Inci Core i5 16GB/512GB"
+               data-brand="NusaTech"
+               data-category-slug="laptop-komputasi"
+               data-price-min="7670000"
+               data-price-max="9240000"
+               data-spread="1570000"
+               data-search-text="Laptop Kerja 14 Inci Core i5 16GB/512GB NT-LP14I5 NusaTech Laptop &amp; Komputasi Core i5, RAM 16GB, SSD 512GB">
+        <div>
+          <div class="card-meta-row">
+            <span class="card-cat">Laptop &amp; Komputasi</span>
+            <span class="mpn-pill">NT-LP14I5</span>
+          </div>
+          <h2 class="card-title"><a href="produk/laptop-kerja-14-inci-core-i5-16gb-512gb-nusatech.html">Laptop Kerja 14 Inci Core i5 16GB/512GB</a></h2>
+          <p class="card-spec-line">NusaTech | Core i5, RAM 16GB, SSD 512GB</p>
+        </div>
+        <div>
+          <div class="price-band">
+            <div>
+              <span class="price-col-label">Harga Bawah</span>
+              <span class="price-col-val price-col-low mono-num" data-min-price="7670000">Rp 7.670.000</span>
+            </div>
+            <div>
+              <span class="price-col-label">Harga Atas</span>
+              <span class="price-col-val mono-num" data-max-price="9240000">Rp 9.240.000</span>
+            </div>
+          </div>
+          <div class="card-footer-row" style="margin-top:0.75rem">
+            <span class="seller-count">5 penjual aktif</span>
+            <a class="btn btn-outline" href="produk/laptop-kerja-14-inci-core-i5-16gb-512gb-nusatech.html">Bandingkan harga</a>
+          </div>
+        </div>
+      </article>
+      <article class="product-card"
+               data-card-mpn="LP-MON24FHD"
+               data-name="Monitor IPS 24 Inci 100Hz Full HD"
+               data-brand="LayarPrima"
+               data-category-slug="laptop-komputasi"
+               data-price-min="1510000"
+               data-price-max="1820000"
+               data-spread="310000"
+               data-search-text="Monitor IPS 24 Inci 100Hz Full HD LP-MON24FHD LayarPrima Laptop &amp; Komputasi 24 Watt, IPS 1920x1080 100Hz">
+        <div>
+          <div class="card-meta-row">
+            <span class="card-cat">Laptop &amp; Komputasi</span>
+            <span class="mpn-pill">LP-MON24FHD</span>
+          </div>
+          <h2 class="card-title"><a href="produk/monitor-ips-24-inci-100hz-full-hd-layarprima.html">Monitor IPS 24 Inci 100Hz Full HD</a></h2>
+          <p class="card-spec-line">LayarPrima | 24 Watt, IPS 1920x1080 100Hz</p>
+        </div>
+        <div>
+          <div class="price-band">
+            <div>
+              <span class="price-col-label">Harga Bawah</span>
+              <span class="price-col-val price-col-low mono-num" data-min-price="1510000">Rp 1.510.000</span>
+            </div>
+            <div>
+              <span class="price-col-label">Harga Atas</span>
+              <span class="price-col-val mono-num" data-max-price="1820000">Rp 1.820.000</span>
+            </div>
+          </div>
+          <div class="card-footer-row" style="margin-top:0.75rem">
+            <span class="seller-count">5 penjual aktif</span>
+            <a class="btn btn-outline" href="produk/monitor-ips-24-inci-100hz-full-hd-layarprima.html">Bandingkan harga</a>
+          </div>
+        </div>
+      </article>
+      <article class="product-card"
+               data-card-mpn="NT-PRN310W"
+               data-name="Printer Ink Tank All-in-One Wi-Fi"
+               data-brand="NusaTech"
+               data-category-slug="laptop-komputasi"
+               data-price-min="2385000"
+               data-price-max="2875000"
+               data-spread="490000"
+               data-search-text="Printer Ink Tank All-in-One Wi-Fi NT-PRN310W NusaTech Laptop &amp; Komputasi 14 Watt, Print/Scan/Copy Wi-Fi">
+        <div>
+          <div class="card-meta-row">
+            <span class="card-cat">Laptop &amp; Komputasi</span>
+            <span class="mpn-pill">NT-PRN310W</span>
+          </div>
+          <h2 class="card-title"><a href="produk/printer-ink-tank-all-in-one-wifi-nusatech.html">Printer Ink Tank All-in-One Wi-Fi</a></h2>
+          <p class="card-spec-line">NusaTech | 14 Watt, Print/Scan/Copy Wi-Fi</p>
+        </div>
+        <div>
+          <div class="price-band">
+            <div>
+              <span class="price-col-label">Harga Bawah</span>
+              <span class="price-col-val price-col-low mono-num" data-min-price="2385000">Rp 2.385.000</span>
+            </div>
+            <div>
+              <span class="price-col-label">Harga Atas</span>
+              <span class="price-col-val mono-num" data-max-price="2875000">Rp 2.875.000</span>
+            </div>
+          </div>
+          <div class="card-footer-row" style="margin-top:0.75rem">
+            <span class="seller-count">5 penjual aktif</span>
+            <a class="btn btn-outline" href="produk/printer-ink-tank-all-in-one-wifi-nusatech.html">Bandingkan harga</a>
+          </div>
+        </div>
+      </article>
+      <article class="product-card"
+               data-card-mpn="AP-AX1800"
+               data-name="Router Wi-Fi 6 Dual Band AX1800"
+               data-brand="ArusPro"
+               data-category-slug="laptop-komputasi"
+               data-price-min="690000"
+               data-price-max="830000"
+               data-spread="140000"
+               data-search-text="Router Wi-Fi 6 Dual Band AX1800 AP-AX1800 ArusPro Laptop &amp; Komputasi 12 Watt, Dual Band 1800 Mbps">
+        <div>
+          <div class="card-meta-row">
+            <span class="card-cat">Laptop &amp; Komputasi</span>
+            <span class="mpn-pill">AP-AX1800</span>
+          </div>
+          <h2 class="card-title"><a href="produk/router-wifi-6-dual-band-ax1800-aruspro.html">Router Wi-Fi 6 Dual Band AX1800</a></h2>
+          <p class="card-spec-line">ArusPro | 12 Watt, Dual Band 1800 Mbps</p>
+        </div>
+        <div>
+          <div class="price-band">
+            <div>
+              <span class="price-col-label">Harga Bawah</span>
+              <span class="price-col-val price-col-low mono-num" data-min-price="690000">Rp 690.000</span>
+            </div>
+            <div>
+              <span class="price-col-label">Harga Atas</span>
+              <span class="price-col-val mono-num" data-max-price="830000">Rp 830.000</span>
+            </div>
+          </div>
+          <div class="card-footer-row" style="margin-top:0.75rem">
+            <span class="seller-count">5 penjual aktif</span>
+            <a class="btn btn-outline" href="produk/router-wifi-6-dual-band-ax1800-aruspro.html">Bandingkan harga</a>
+          </div>
+        </div>
+      </article>
+      <article class="product-card"
+               data-card-mpn="VL-UPS650"
+               data-name="UPS 650VA Backup Listrik Kantor"
+               data-brand="Voltara"
+               data-category-slug="aksesori-kelistrikan"
+               data-price-min="725000"
+               data-price-max="875000"
+               data-spread="150000"
+               data-search-text="UPS 650VA Backup Listrik Kantor VL-UPS650 Voltara Aksesori &amp; Kelistrikan 650VA / 390W, AVR + 2 Stop Kontak">
+        <div>
+          <div class="card-meta-row">
+            <span class="card-cat">Aksesori &amp; Kelistrikan</span>
+            <span class="mpn-pill">VL-UPS650</span>
+          </div>
+          <h2 class="card-title"><a href="produk/ups-650va-backup-listrik-kantor-voltara.html">UPS 650VA Backup Listrik Kantor</a></h2>
+          <p class="card-spec-line">Voltara | 650VA / 390W, AVR + 2 Stop Kontak</p>
+        </div>
+        <div>
+          <div class="price-band">
+            <div>
+              <span class="price-col-label">Harga Bawah</span>
+              <span class="price-col-val price-col-low mono-num" data-min-price="725000">Rp 725.000</span>
+            </div>
+            <div>
+              <span class="price-col-label">Harga Atas</span>
+              <span class="price-col-val mono-num" data-max-price="875000">Rp 875.000</span>
+            </div>
+          </div>
+          <div class="card-footer-row" style="margin-top:0.75rem">
+            <span class="seller-count">5 penjual aktif</span>
+            <a class="btn btn-outline" href="produk/ups-650va-backup-listrik-kantor-voltara.html">Bandingkan harga</a>
+          </div>
+        </div>
+      </article>
+      <article class="product-card"
+               data-card-mpn="VL-STV1000"
+               data-name="Stabilizer Tegangan 1000VA Digital"
+               data-brand="Voltara"
+               data-category-slug="aksesori-kelistrikan"
+               data-price-min="545000"
+               data-price-max="660000"
+               data-spread="115000"
+               data-search-text="Stabilizer Tegangan 1000VA Digital VL-STV1000 Voltara Aksesori &amp; Kelistrikan 1000VA, Servo Motor Digital">
+        <div>
+          <div class="card-meta-row">
+            <span class="card-cat">Aksesori &amp; Kelistrikan</span>
+            <span class="mpn-pill">VL-STV1000</span>
+          </div>
+          <h2 class="card-title"><a href="produk/stabilizer-tegangan-1000va-digital-voltara.html">Stabilizer Tegangan 1000VA Digital</a></h2>
+          <p class="card-spec-line">Voltara | 1000VA, Servo Motor Digital</p>
+        </div>
+        <div>
+          <div class="price-band">
+            <div>
+              <span class="price-col-label">Harga Bawah</span>
+              <span class="price-col-val price-col-low mono-num" data-min-price="545000">Rp 545.000</span>
+            </div>
+            <div>
+              <span class="price-col-label">Harga Atas</span>
+              <span class="price-col-val mono-num" data-max-price="660000">Rp 660.000</span>
+            </div>
+          </div>
+          <div class="card-footer-row" style="margin-top:0.75rem">
+            <span class="seller-count">5 penjual aktif</span>
+            <a class="btn btn-outline" href="produk/stabilizer-tegangan-1000va-digital-voltara.html">Bandingkan harga</a>
+          </div>
+        </div>
+      </article>
+      <article class="product-card"
+               data-card-mpn="VL-SRG6L"
+               data-name="Stop Kontak 6 Lubang Surge Protector"
+               data-brand="Voltara"
+               data-category-slug="aksesori-kelistrikan"
+               data-price-min="165000"
+               data-price-max="195000"
+               data-spread="30000"
+               data-search-text="Stop Kontak 6 Lubang Surge Protector VL-SRG6L Voltara Aksesori &amp; Kelistrikan Maks 2500W 10A, Kabel 2 Meter">
+        <div>
+          <div class="card-meta-row">
+            <span class="card-cat">Aksesori &amp; Kelistrikan</span>
+            <span class="mpn-pill">VL-SRG6L</span>
+          </div>
+          <h2 class="card-title"><a href="produk/stop-kontak-6-lubang-surge-protector-voltara.html">Stop Kontak 6 Lubang Surge Protector</a></h2>
+          <p class="card-spec-line">Voltara | Maks 2500W 10A, Kabel 2 Meter</p>
+        </div>
+        <div>
+          <div class="price-band">
+            <div>
+              <span class="price-col-label">Harga Bawah</span>
+              <span class="price-col-val price-col-low mono-num" data-min-price="165000">Rp 165.000</span>
+            </div>
+            <div>
+              <span class="price-col-label">Harga Atas</span>
+              <span class="price-col-val mono-num" data-max-price="195000">Rp 195.000</span>
+            </div>
+          </div>
+          <div class="card-footer-row" style="margin-top:0.75rem">
+            <span class="seller-count">5 penjual aktif</span>
+            <a class="btn btn-outline" href="produk/stop-kontak-6-lubang-surge-protector-voltara.html">Bandingkan harga</a>
+          </div>
+        </div>
+      </article>
+      <article class="product-card"
+               data-card-mpn="AP-HDMI21"
+               data-name="Kabel HDMI 2.1 Braided 2 Meter"
+               data-brand="ArusPro"
+               data-category-slug="aksesori-kelistrikan"
+               data-price-min="85000"
+               data-price-max="105000"
+               data-spread="20000"
+               data-search-text="Kabel HDMI 2.1 Braided 2 Meter AP-HDMI21 ArusPro Aksesori &amp; Kelistrikan 48 Gbps, 8K 60Hz / 4K 120Hz">
+        <div>
+          <div class="card-meta-row">
+            <span class="card-cat">Aksesori &amp; Kelistrikan</span>
+            <span class="mpn-pill">AP-HDMI21</span>
+          </div>
+          <h2 class="card-title"><a href="produk/kabel-hdmi-21-braided-2-meter-aruspro.html">Kabel HDMI 2.1 Braided 2 Meter</a></h2>
+          <p class="card-spec-line">ArusPro | 48 Gbps, 8K 60Hz / 4K 120Hz</p>
+        </div>
+        <div>
+          <div class="price-band">
+            <div>
+              <span class="price-col-label">Harga Bawah</span>
+              <span class="price-col-val price-col-low mono-num" data-min-price="85000">Rp 85.000</span>
+            </div>
+            <div>
+              <span class="price-col-label">Harga Atas</span>
+              <span class="price-col-val mono-num" data-max-price="105000">Rp 105.000</span>
+            </div>
+          </div>
+          <div class="card-footer-row" style="margin-top:0.75rem">
+            <span class="seller-count">5 penjual aktif</span>
+            <a class="btn btn-outline" href="produk/kabel-hdmi-21-braided-2-meter-aruspro.html">Bandingkan harga</a>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>PasarVolt (Data Demo POC). Katalog HTML statis ramah crawler untuk benchmark harga atas dan harga bawah produk elektronik.</p>
+      <p class="mono-num">24 Produk | 120 Penawaran Penjual</p>
+    </div>
+  </footer>
+  <script src="assets/marketplace.js"></script>
+</body>
+</html>

@@ -1,0 +1,670 @@
+{
+  "poc_name": "SYNCHRO 4-Source Electronics POC Dummy Data",
+  "period": "2026-06-01 to 2026-11-30",
+  "seed": 20261217,
+  "cleansing_dispositions": {
+    "drop_or_quarantine": [
+      "Duplicate invoices/orders/rows (keep first occurrence, drop copy)",
+      "Blank separator rows in Toko 2 Excel files",
+      "Defective numeric lines with qty <= 0 or unit price = 0 (quarantine)"
+    ],
+    "auto_repair_keep_row": [
+      "Recalculate mismatched header totals (total_netto / Total_Bayar / grand_total_idr) from line items",
+      "Normalize mixed dates (DD/MM/YYYY, DD-Mon-YYYY) to ISO YYYY-MM-DD",
+      "Parse Rupiah text strings ('Rp 4.490.000', '4,490,000') to integer IDR",
+      "Trim extra whitespace, normalize casing, map city aliases (SBY -> Surabaya, Kota Surabaya -> Surabaya)",
+      "Standardize status (SELESAI/Done/Lunas/Completed -> Selesai; Cancel/Cancelled -> Batal; In Progress -> Diproses)",
+      "Standardize payment channels (TRF/TRF Bank/transfer bank -> Transfer Bank; qris -> QRIS)",
+      "Backfill missing Kode_Pabrikan in Toko 2 via Daftar_Harga_Toko2 lookup on Kode_Item",
+      "Resolve 3 NULL mpn_code units in Toko 3 via normalized item_name + brand_name match"
+    ]
+  },
+  "sources": {
+    "toko_1_mysql": {
+      "file": "toko-1-mysql/toko1_mysql.sql",
+      "dialect": "MySQL 8.0+",
+      "baris_mentah": 184,
+      "baris_detail_mentah": 316,
+      "baris_bersih_semua_status": 176,
+      "baris_bersih_selesai": 153,
+      "omzet_bersih_selesai_idr": 1103330000,
+      "anomalies": {
+        "duplicate_nota_count": 4,
+        "arithmetic_mismatch_count": 3,
+        "negative_qty_count": 2,
+        "zero_price_count": 2,
+        "dirty_kota_customers": 5,
+        "dirty_phone_customers": 10,
+        "dirty_status_rows": 19,
+        "dirty_payment_rows": 10,
+        "dirty_product_name_snaps": 23,
+        "dirty_brand_master_rows": 2
+      },
+      "examples": {
+        "duplicate_nota": [
+          "T1/2026/06/0013",
+          "T1/2026/07/0025",
+          "T1/2026/09/0019",
+          "T1/2026/11/0010"
+        ],
+        "arithmetic_mismatch": [
+          {
+            "no_nota": "T1/2026/06/0023",
+            "recorded_total_netto": 1750000,
+            "expected_total_netto": 1725000
+          },
+          {
+            "no_nota": "T1/2026/08/0029",
+            "recorded_total_netto": 24170000,
+            "expected_total_netto": 24220000
+          },
+          {
+            "no_nota": "T1/2026/10/0022",
+            "recorded_total_netto": 8520000,
+            "expected_total_netto": 8420000
+          }
+        ],
+        "negative_qty": [
+          {
+            "no_nota": "T1/2026/07/0006",
+            "qty": -1
+          },
+          {
+            "no_nota": "T1/2026/10/0008",
+            "qty": -1
+          }
+        ],
+        "zero_price": [
+          {
+            "no_nota": "T1/2026/08/0008",
+            "harga_sat": 0
+          },
+          {
+            "no_nota": "T1/2026/11/0016",
+            "harga_sat": 0
+          }
+        ]
+      }
+    },
+    "toko_2_excel": {
+      "files": [
+        {
+          "file": "toko-2-excel/sales_toko2_2026_06.xlsx",
+          "raw_rows": 32
+        },
+        {
+          "file": "toko-2-excel/sales_toko2_2026_07.xlsx",
+          "raw_rows": 33
+        },
+        {
+          "file": "toko-2-excel/sales_toko2_2026_08.xlsx",
+          "raw_rows": 32
+        },
+        {
+          "file": "toko-2-excel/sales_toko2_2026_09.xlsx",
+          "raw_rows": 32
+        },
+        {
+          "file": "toko-2-excel/sales_toko2_2026_10.xlsx",
+          "raw_rows": 33
+        },
+        {
+          "file": "toko-2-excel/sales_toko2_2026_11.xlsx",
+          "raw_rows": 32
+        }
+      ],
+      "optional_consolidated_file": "toko-2-excel/rekap_opsional/sales_toko2_gabungan_2026.xlsx",
+      "format": "Excel OOXML (.xlsx)",
+      "baris_mentah": 194,
+      "baris_bersih_semua_status": 186,
+      "baris_bersih_selesai": 171,
+      "omzet_bersih_selesai_idr": 562670000,
+      "anomalies": {
+        "mixed_date_dd_mm_yyyy": 24,
+        "mixed_date_dd_mon_yyyy": 12,
+        "currency_stored_as_text": 15,
+        "exact_duplicate_rows": 6,
+        "blank_separator_rows": 2,
+        "missing_kode_pabrikan": 10,
+        "missing_or_placeholder_kota": 8,
+        "missing_cara_bayar": 4,
+        "arithmetic_mismatch_count": 4
+      },
+      "examples": {
+        "duplicate_invoices": [
+          "T2-202606-0001",
+          "T2-202607-0001",
+          "T2-202608-0001",
+          "T2-202609-0001",
+          "T2-202610-0001",
+          "T2-202611-0001"
+        ],
+        "arithmetic_mismatch": [
+          {
+            "invoice": "T2-202606-0011",
+            "recorded_total": 2910000,
+            "expected_total": 2860000
+          },
+          {
+            "invoice": "T2-202607-0019",
+            "recorded_total": 17385000,
+            "expected_total": 17415000
+          },
+          {
+            "invoice": "T2-202609-0020",
+            "recorded_total": 2035000,
+            "expected_total": 1960000
+          },
+          {
+            "invoice": "T2-202611-0009",
+            "recorded_total": 2315000,
+            "expected_total": 2340000
+          }
+        ],
+        "rp_text_samples": [
+          {
+            "invoice": "T2-202606-0004",
+            "harga_raw": "1,545,000",
+            "total_raw": "1,545,000"
+          },
+          {
+            "invoice": "T2-202606-0012",
+            "harga_raw": "980,000",
+            "total_raw": "980,000"
+          },
+          {
+            "invoice": "T2-202606-0025",
+            "harga_raw": "Rp 2.270.000",
+            "total_raw": "Rp 2.270.000"
+          },
+          {
+            "invoice": "T2-202607-0004",
+            "harga_raw": "Rp 490.000",
+            "total_raw": "Rp 490.000"
+          }
+        ],
+        "mixed_date_samples": [
+          {
+            "invoice": "T2-202606-0003",
+            "raw_date": "03/06/2026"
+          },
+          {
+            "invoice": "T2-202606-0006",
+            "raw_date": "05-Jun-2026"
+          },
+          {
+            "invoice": "T2-202606-0009",
+            "raw_date": "07/06/2026"
+          },
+          {
+            "invoice": "T2-202606-0016",
+            "raw_date": "13/06/2026"
+          },
+          {
+            "invoice": "T2-202606-0020",
+            "raw_date": "18-Jun-2026"
+          },
+          {
+            "invoice": "T2-202607-0006",
+            "raw_date": "08-Jul-2026"
+          }
+        ],
+        "blank_row_files": [
+          "sales_toko2_2026_07.xlsx",
+          "sales_toko2_2026_10.xlsx"
+        ]
+      }
+    },
+    "toko_3_postgresql": {
+      "file": "toko-3-postgresql/toko3_postgresql.sql",
+      "dialect": "PostgreSQL 14+",
+      "baris_mentah": 154,
+      "baris_detail_mentah": 248,
+      "baris_bersih_semua_status": 146,
+      "baris_bersih_selesai": 132,
+      "omzet_bersih_selesai_idr": 366155000,
+      "anomalies": {
+        "duplicate_work_order_count": 4,
+        "arithmetic_mismatch_count": 3,
+        "invalid_qty_count": 2,
+        "zero_price_count": 2,
+        "missing_mpn_on_canonical_units": 3,
+        "dirty_phone_clients": 12,
+        "dirty_city_clients": 5,
+        "dirty_status_rows": 42
+      },
+      "examples": {
+        "duplicate_work_orders": [
+          "WO-T3-202606-0012",
+          "WO-T3-202607-0023",
+          "WO-T3-202609-0021",
+          "WO-T3-202611-0010"
+        ],
+        "arithmetic_mismatch": [
+          {
+            "work_order_no": "WO-T3-202606-0020",
+            "recorded_grand_total": 1730000,
+            "expected_grand_total": 1695000
+          },
+          {
+            "work_order_no": "WO-T3-202608-0024",
+            "recorded_grand_total": 880000,
+            "expected_grand_total": 925000
+          },
+          {
+            "work_order_no": "WO-T3-202610-0022",
+            "recorded_grand_total": 4595000,
+            "expected_grand_total": 4520000
+          }
+        ],
+        "invalid_qty": [
+          {
+            "work_order_no": "WO-T3-202607-0007",
+            "qty": 0
+          },
+          {
+            "work_order_no": "WO-T3-202610-0010",
+            "qty": -1
+          }
+        ],
+        "zero_price": [
+          {
+            "work_order_no": "WO-T3-202608-0009",
+            "unit_price_idr": 0
+          },
+          {
+            "work_order_no": "WO-T3-202611-0015",
+            "unit_price_idr": 0
+          }
+        ],
+        "null_mpn_units": [
+          {
+            "item_id": "SVC-UNIT-001",
+            "item_name": "Smart TV LED 32 Inci HD",
+            "true_mpn": "LP-TV32HD"
+          },
+          {
+            "item_id": "SVC-UNIT-005",
+            "item_name": "Rice Cooker Digital 1.8 Liter",
+            "true_mpn": "KH-RC18DIG"
+          },
+          {
+            "item_id": "SVC-UNIT-009",
+            "item_name": "Monitor IPS 24 Inci 100Hz Full HD",
+            "true_mpn": "LP-MON24FHD"
+          }
+        ]
+      }
+    },
+    "marketplace_web": {
+      "directory": "marketplace-web/",
+      "base_url_for_sitemap": "http://localhost:8080",
+      "html_pages": 31,
+      "product_pages": 24,
+      "category_pages": 6,
+      "total_seller_offers": 120
+    }
+  },
+  "price_benchmarks": [
+    {
+      "mpn_code": "LP-TV32HD",
+      "nama_kanonik": "Smart TV LED 32 Inci HD",
+      "merek": "LayarPrima",
+      "kategori": "Televisi & Audio",
+      "harga_modal": 1740000,
+      "harga_bawah": 2035000,
+      "harga_rata_rata": 2238000,
+      "harga_atas": 2455000,
+      "marketplace_seller_count": 5,
+      "harga_toko1": 2280000,
+      "harga_toko2": 2270000,
+      "harga_toko3": 2285000,
+      "expected_insight_flag": "NORMAL"
+    },
+    {
+      "mpn_code": "LP-TV43UHD",
+      "nama_kanonik": "Smart TV LED 43 Inci 4K UHD",
+      "merek": "LayarPrima",
+      "kategori": "Televisi & Audio",
+      "harga_modal": 3320000,
+      "harga_bawah": 3860000,
+      "harga_rata_rata": 4242000,
+      "harga_atas": 4650000,
+      "marketplace_seller_count": 5,
+      "harga_toko1": 5510000,
+      "harga_toko2": 5465000,
+      "harga_toko3": null,
+      "expected_insight_flag": "OVERPRICED"
+    },
+    {
+      "mpn_code": "NT-TV55HDR",
+      "nama_kanonik": "Smart TV LED 55 Inci 4K HDR",
+      "merek": "NusaTech",
+      "kategori": "Televisi & Audio",
+      "harga_modal": 5420000,
+      "harga_bawah": 6165000,
+      "harga_rata_rata": 6780000,
+      "harga_atas": 7435000,
+      "marketplace_seller_count": 5,
+      "harga_toko1": 6900000,
+      "harga_toko2": 6890000,
+      "harga_toko3": 6905000,
+      "expected_insight_flag": "NORMAL"
+    },
+    {
+      "mpn_code": "AP-SB210W",
+      "nama_kanonik": "Soundbar Bluetooth 2.1 Subwoofer",
+      "merek": "ArusPro",
+      "kategori": "Televisi & Audio",
+      "harga_modal": 1100000,
+      "harga_bawah": 1370000,
+      "harga_rata_rata": 1505000,
+      "harga_atas": 1650000,
+      "marketplace_seller_count": 5,
+      "harga_toko1": 1535000,
+      "harga_toko2": 1545000,
+      "harga_toko3": null,
+      "expected_insight_flag": "NORMAL"
+    },
+    {
+      "mpn_code": "DJ-AC05STD",
+      "nama_kanonik": "AC Split Standar 0.5 PK",
+      "merek": "DinginJaya",
+      "kategori": "Pendingin Ruangan",
+      "harga_modal": 2360000,
+      "harga_bawah": 2745000,
+      "harga_rata_rata": 3015000,
+      "harga_atas": 3305000,
+      "marketplace_seller_count": 5,
+      "harga_toko1": 3070000,
+      "harga_toko2": 3060000,
+      "harga_toko3": 3075000,
+      "expected_insight_flag": "NORMAL"
+    },
+    {
+      "mpn_code": "DJ-AC10INV",
+      "nama_kanonik": "AC Split Inverter 1 PK Hemat Daya",
+      "merek": "DinginJaya",
+      "kategori": "Pendingin Ruangan",
+      "harga_modal": 3580000,
+      "harga_bawah": 4095000,
+      "harga_rata_rata": 4504000,
+      "harga_atas": 4940000,
+      "marketplace_seller_count": 5,
+      "harga_toko1": 5855000,
+      "harga_toko2": 5805000,
+      "harga_toko3": 5880000,
+      "expected_insight_flag": "OVERPRICED"
+    },
+    {
+      "mpn_code": "KH-COOL10L",
+      "nama_kanonik": "Air Cooler Portable Tangki 10L",
+      "merek": "KaryaHome",
+      "kategori": "Pendingin Ruangan",
+      "harga_modal": 910000,
+      "harga_bawah": 1155000,
+      "harga_rata_rata": 1271000,
+      "harga_atas": 1395000,
+      "marketplace_seller_count": 5,
+      "harga_toko1": 1295000,
+      "harga_toko2": 1285000,
+      "harga_toko3": null,
+      "expected_insight_flag": "NORMAL"
+    },
+    {
+      "mpn_code": "KH-FAN16R",
+      "nama_kanonik": "Kipas Angin Berdiri 16 Inci Remote",
+      "merek": "KaryaHome",
+      "kategori": "Pendingin Ruangan",
+      "harga_modal": 330000,
+      "harga_bawah": 430000,
+      "harga_rata_rata": 471000,
+      "harga_atas": 515000,
+      "marketplace_seller_count": 5,
+      "harga_toko1": 480000,
+      "harga_toko2": 490000,
+      "harga_toko3": null,
+      "expected_insight_flag": "NORMAL"
+    },
+    {
+      "mpn_code": "KH-RC18DIG",
+      "nama_kanonik": "Rice Cooker Digital 1.8 Liter",
+      "merek": "KaryaHome",
+      "kategori": "Peralatan Dapur",
+      "harga_modal": 470000,
+      "harga_bawah": 600000,
+      "harga_rata_rata": 657000,
+      "harga_atas": 720000,
+      "marketplace_seller_count": 5,
+      "harga_toko1": 670000,
+      "harga_toko2": 660000,
+      "harga_toko3": 675000,
+      "expected_insight_flag": "NORMAL"
+    },
+    {
+      "mpn_code": "KH-DP1800",
+      "nama_kanonik": "Kompor Induksi Satu Tungku 1800W",
+      "merek": "KaryaHome",
+      "kategori": "Peralatan Dapur",
+      "harga_modal": 565000,
+      "harga_bawah": 685000,
+      "harga_rata_rata": 753000,
+      "harga_atas": 825000,
+      "marketplace_seller_count": 5,
+      "harga_toko1": 605000,
+      "harga_toko2": 595000,
+      "harga_toko3": null,
+      "expected_insight_flag": "UNDERPRICED"
+    },
+    {
+      "mpn_code": "KH-MW20DIG",
+      "nama_kanonik": "Microwave Oven 20 Liter Digital",
+      "merek": "KaryaHome",
+      "kategori": "Peralatan Dapur",
+      "harga_modal": 1050000,
+      "harga_bawah": 1285000,
+      "harga_rata_rata": 1411000,
+      "harga_atas": 1545000,
+      "marketplace_seller_count": 5,
+      "harga_toko1": 1440000,
+      "harga_toko2": 1430000,
+      "harga_toko3": 1445000,
+      "expected_insight_flag": "NORMAL"
+    },
+    {
+      "mpn_code": "NT-AF45NS",
+      "nama_kanonik": "Air Fryer 4.5 Liter Non-Stick",
+      "merek": "NusaTech",
+      "kategori": "Peralatan Dapur",
+      "harga_modal": 680000,
+      "harga_bawah": 865000,
+      "harga_rata_rata": 951000,
+      "harga_atas": 1045000,
+      "marketplace_seller_count": 5,
+      "harga_toko1": 970000,
+      "harga_toko2": 980000,
+      "harga_toko3": null,
+      "expected_insight_flag": "NORMAL"
+    },
+    {
+      "mpn_code": "DJ-MK210NF",
+      "nama_kanonik": "Kulkas 2 Pintu No-Frost 210L",
+      "merek": "DinginJaya",
+      "kategori": "Mesin Cuci & Kulkas",
+      "harga_modal": 2790000,
+      "harga_bawah": 3220000,
+      "harga_rata_rata": 3539000,
+      "harga_atas": 3880000,
+      "marketplace_seller_count": 5,
+      "harga_toko1": 3605000,
+      "harga_toko2": 3595000,
+      "harga_toko3": 3610000,
+      "expected_insight_flag": "NORMAL"
+    },
+    {
+      "mpn_code": "DJ-MK320I",
+      "nama_kanonik": "Kulkas Inverter 2 Pintu 320L",
+      "merek": "DinginJaya",
+      "kategori": "Mesin Cuci & Kulkas",
+      "harga_modal": 4050000,
+      "harga_bawah": 4815000,
+      "harga_rata_rata": 5293000,
+      "harga_atas": 5800000,
+      "marketplace_seller_count": 5,
+      "harga_toko1": 4235000,
+      "harga_toko2": 4190000,
+      "harga_toko3": 4260000,
+      "expected_insight_flag": "UNDERPRICED"
+    },
+    {
+      "mpn_code": "KH-WM8TOP",
+      "nama_kanonik": "Mesin Cuci Top Loading 8 Kg",
+      "merek": "KaryaHome",
+      "kategori": "Mesin Cuci & Kulkas",
+      "harga_modal": 2120000,
+      "harga_bawah": 2465000,
+      "harga_rata_rata": 2711000,
+      "harga_atas": 2975000,
+      "marketplace_seller_count": 5,
+      "harga_toko1": 2760000,
+      "harga_toko2": 2750000,
+      "harga_toko3": null,
+      "expected_insight_flag": "NORMAL"
+    },
+    {
+      "mpn_code": "NT-WM9FRT",
+      "nama_kanonik": "Mesin Cuci Front Loading Inverter 9 Kg",
+      "merek": "NusaTech",
+      "kategori": "Mesin Cuci & Kulkas",
+      "harga_modal": 4320000,
+      "harga_bawah": 4950000,
+      "harga_rata_rata": 5441000,
+      "harga_atas": 5965000,
+      "marketplace_seller_count": 5,
+      "harga_toko1": 5540000,
+      "harga_toko2": 5550000,
+      "harga_toko3": null,
+      "expected_insight_flag": "NORMAL"
+    },
+    {
+      "mpn_code": "NT-LP14I5",
+      "nama_kanonik": "Laptop Kerja 14 Inci Core i5 16GB/512GB",
+      "merek": "NusaTech",
+      "kategori": "Laptop & Komputasi",
+      "harga_modal": 6950000,
+      "harga_bawah": 7670000,
+      "harga_rata_rata": 8431000,
+      "harga_atas": 9240000,
+      "marketplace_seller_count": 5,
+      "harga_toko1": 10950000,
+      "harga_toko2": 10855000,
+      "harga_toko3": null,
+      "expected_insight_flag": "OVERPRICED"
+    },
+    {
+      "mpn_code": "LP-MON24FHD",
+      "nama_kanonik": "Monitor IPS 24 Inci 100Hz Full HD",
+      "merek": "LayarPrima",
+      "kategori": "Laptop & Komputasi",
+      "harga_modal": 1280000,
+      "harga_bawah": 1510000,
+      "harga_rata_rata": 1660000,
+      "harga_atas": 1820000,
+      "marketplace_seller_count": 5,
+      "harga_toko1": 1690000,
+      "harga_toko2": 1700000,
+      "harga_toko3": 1695000,
+      "expected_insight_flag": "NORMAL"
+    },
+    {
+      "mpn_code": "NT-PRN310W",
+      "nama_kanonik": "Printer Ink Tank All-in-One Wi-Fi",
+      "merek": "NusaTech",
+      "kategori": "Laptop & Komputasi",
+      "harga_modal": 2080000,
+      "harga_bawah": 2385000,
+      "harga_rata_rata": 2624000,
+      "harga_atas": 2875000,
+      "marketplace_seller_count": 5,
+      "harga_toko1": 2670000,
+      "harga_toko2": 2660000,
+      "harga_toko3": 2675000,
+      "expected_insight_flag": "NORMAL"
+    },
+    {
+      "mpn_code": "AP-AX1800",
+      "nama_kanonik": "Router Wi-Fi 6 Dual Band AX1800",
+      "merek": "ArusPro",
+      "kategori": "Laptop & Komputasi",
+      "harga_modal": 540000,
+      "harga_bawah": 690000,
+      "harga_rata_rata": 757000,
+      "harga_atas": 830000,
+      "marketplace_seller_count": 5,
+      "harga_toko1": 770000,
+      "harga_toko2": 780000,
+      "harga_toko3": null,
+      "expected_insight_flag": "NORMAL"
+    },
+    {
+      "mpn_code": "VL-UPS650",
+      "nama_kanonik": "UPS 650VA Backup Listrik Kantor",
+      "merek": "Voltara",
+      "kategori": "Aksesori & Kelistrikan",
+      "harga_modal": 665000,
+      "harga_bawah": 725000,
+      "harga_rata_rata": 799000,
+      "harga_atas": 875000,
+      "marketplace_seller_count": 5,
+      "harga_toko1": 630000,
+      "harga_toko2": 635000,
+      "harga_toko3": null,
+      "expected_insight_flag": "UNDERPRICED"
+    },
+    {
+      "mpn_code": "VL-STV1000",
+      "nama_kanonik": "Stabilizer Tegangan 1000VA Digital",
+      "merek": "Voltara",
+      "kategori": "Aksesori & Kelistrikan",
+      "harga_modal": 420000,
+      "harga_bawah": 545000,
+      "harga_rata_rata": 600000,
+      "harga_atas": 660000,
+      "marketplace_seller_count": 5,
+      "harga_toko1": 610000,
+      "harga_toko2": 620000,
+      "harga_toko3": 615000,
+      "expected_insight_flag": "NORMAL"
+    },
+    {
+      "mpn_code": "VL-SRG6L",
+      "nama_kanonik": "Stop Kontak 6 Lubang Surge Protector",
+      "merek": "Voltara",
+      "kategori": "Aksesori & Kelistrikan",
+      "harga_modal": 115000,
+      "harga_bawah": 165000,
+      "harga_rata_rata": 179000,
+      "harga_atas": 195000,
+      "marketplace_seller_count": 5,
+      "harga_toko1": 185000,
+      "harga_toko2": 175000,
+      "harga_toko3": 190000,
+      "expected_insight_flag": "NORMAL"
+    },
+    {
+      "mpn_code": "AP-HDMI21",
+      "nama_kanonik": "Kabel HDMI 2.1 Braided 2 Meter",
+      "merek": "ArusPro",
+      "kategori": "Aksesori & Kelistrikan",
+      "harga_modal": 56000,
+      "harga_bawah": 85000,
+      "harga_rata_rata": 95000,
+      "harga_atas": 105000,
+      "marketplace_seller_count": 5,
+      "harga_toko1": 100000,
+      "harga_toko2": 100000,
+      "harga_toko3": null,
+      "expected_insight_flag": "NORMAL"
+    }
+  ]
+}

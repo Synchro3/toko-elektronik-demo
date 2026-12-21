@@ -1,0 +1,1280 @@
+{
+  "marketplace_name": "PasarVolt",
+  "label": "Data Demo POC",
+  "product_count": 24,
+  "total_seller_offers": 120,
+  "products": [
+    {
+      "mpn_code": "LP-TV32HD",
+      "nama_produk": "Smart TV LED 32 Inci HD",
+      "merek": "LayarPrima",
+      "kategori": "Televisi & Audio",
+      "relative_url": "produk/smart-tv-led-32-inci-hd-layarprima.html",
+      "harga_bawah": 2035000,
+      "harga_rata_rata": 2238000,
+      "harga_atas": 2455000,
+      "seller_count": 5,
+      "offers": [
+        {
+          "seller_name": "Sentra Listrik & Home",
+          "seller_city": "Surabaya",
+          "rating": "4.8",
+          "stock_label": "Stok terbatas",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 2035000
+        },
+        {
+          "seller_name": "Kencana Electric Store",
+          "seller_city": "Bandung",
+          "rating": "4.7",
+          "stock_label": "Tersedia",
+          "delivery_note": "Estimasi 1-2 hari",
+          "price_idr": 2135000
+        },
+        {
+          "seller_name": "Bintang Timur Elektronik",
+          "seller_city": "Surabaya",
+          "rating": "4.7",
+          "stock_label": "Tersedia",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 2235000
+        },
+        {
+          "seller_name": "Prima Karya Gadget",
+          "seller_city": "Jakarta",
+          "rating": "4.9",
+          "stock_label": "Tersedia",
+          "delivery_note": "Estimasi 1-2 hari",
+          "price_idr": 2330000
+        },
+        {
+          "seller_name": "Gudang Elektronik Nusantara",
+          "seller_city": "Jakarta",
+          "rating": "4.9",
+          "stock_label": "Tersedia",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 2455000
+        }
+      ]
+    },
+    {
+      "mpn_code": "LP-TV43UHD",
+      "nama_produk": "Smart TV LED 43 Inci 4K UHD",
+      "merek": "LayarPrima",
+      "kategori": "Televisi & Audio",
+      "relative_url": "produk/smart-tv-led-43-inci-4k-uhd-layarprima.html",
+      "harga_bawah": 3860000,
+      "harga_rata_rata": 4242000,
+      "harga_atas": 4650000,
+      "seller_count": 5,
+      "offers": [
+        {
+          "seller_name": "Surya Mandiri Appliance",
+          "seller_city": "Semarang",
+          "rating": "4.8",
+          "stock_label": "Stok terbatas",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 3860000
+        },
+        {
+          "seller_name": "Prima Karya Gadget",
+          "seller_city": "Jakarta",
+          "rating": "4.9",
+          "stock_label": "Tersedia",
+          "delivery_note": "Estimasi 1-2 hari",
+          "price_idr": 4045000
+        },
+        {
+          "seller_name": "Mega Elektronika Official",
+          "seller_city": "Bandung",
+          "rating": "4.9",
+          "stock_label": "Tersedia",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 4235000
+        },
+        {
+          "seller_name": "Gudang Elektronik Nusantara",
+          "seller_city": "Jakarta",
+          "rating": "4.9",
+          "stock_label": "Tersedia",
+          "delivery_note": "Estimasi 1-2 hari",
+          "price_idr": 4420000
+        },
+        {
+          "seller_name": "Bintang Timur Elektronik",
+          "seller_city": "Surabaya",
+          "rating": "4.7",
+          "stock_label": "Tersedia",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 4650000
+        }
+      ]
+    },
+    {
+      "mpn_code": "NT-TV55HDR",
+      "nama_produk": "Smart TV LED 55 Inci 4K HDR",
+      "merek": "NusaTech",
+      "kategori": "Televisi & Audio",
+      "relative_url": "produk/smart-tv-led-55-inci-4k-hdr-nusatech.html",
+      "harga_bawah": 6165000,
+      "harga_rata_rata": 6780000,
+      "harga_atas": 7435000,
+      "seller_count": 5,
+      "offers": [
+        {
+          "seller_name": "Gudang Elektronik Nusantara",
+          "seller_city": "Jakarta",
+          "rating": "4.9",
+          "stock_label": "Stok terbatas",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 6165000
+        },
+        {
+          "seller_name": "Sentra Listrik & Home",
+          "seller_city": "Surabaya",
+          "rating": "4.8",
+          "stock_label": "Tersedia",
+          "delivery_note": "Estimasi 1-2 hari",
+          "price_idr": 6465000
+        },
+        {
+          "seller_name": "Bintang Timur Elektronik",
+          "seller_city": "Surabaya",
+          "rating": "4.7",
+          "stock_label": "Tersedia",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 6765000
+        },
+        {
+          "seller_name": "Jaya Abadi Home Tech",
+          "seller_city": "Bekasi",
+          "rating": "4.6",
+          "stock_label": "Tersedia",
+          "delivery_note": "Estimasi 1-2 hari",
+          "price_idr": 7070000
+        },
+        {
+          "seller_name": "Prima Karya Gadget",
+          "seller_city": "Jakarta",
+          "rating": "4.9",
+          "stock_label": "Tersedia",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 7435000
+        }
+      ]
+    },
+    {
+      "mpn_code": "AP-SB210W",
+      "nama_produk": "Soundbar Bluetooth 2.1 Subwoofer",
+      "merek": "ArusPro",
+      "kategori": "Televisi & Audio",
+      "relative_url": "produk/soundbar-bluetooth-21-subwoofer-aruspro.html",
+      "harga_bawah": 1370000,
+      "harga_rata_rata": 1505000,
+      "harga_atas": 1650000,
+      "seller_count": 5,
+      "offers": [
+        {
+          "seller_name": "Mitra Distribusi Elektronik",
+          "seller_city": "Sidoarjo",
+          "rating": "4.8",
+          "stock_label": "Stok terbatas",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 1370000
+        },
+        {
+          "seller_name": "Sumber Makmur Teknik",
+          "seller_city": "Malang",
+          "rating": "4.6",
+          "stock_label": "Tersedia",
+          "delivery_note": "Estimasi 1-2 hari",
+          "price_idr": 1435000
+        },
+        {
+          "seller_name": "Surya Mandiri Appliance",
+          "seller_city": "Semarang",
+          "rating": "4.8",
+          "stock_label": "Tersedia",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 1500000
+        },
+        {
+          "seller_name": "Indah Perkasa Elektronika",
+          "seller_city": "Jakarta",
+          "rating": "4.8",
+          "stock_label": "Tersedia",
+          "delivery_note": "Estimasi 1-2 hari",
+          "price_idr": 1570000
+        },
+        {
+          "seller_name": "Cahaya Niaga Digital",
+          "seller_city": "Tangerang",
+          "rating": "4.7",
+          "stock_label": "Tersedia",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 1650000
+        }
+      ]
+    },
+    {
+      "mpn_code": "DJ-AC05STD",
+      "nama_produk": "AC Split Standar 0.5 PK",
+      "merek": "DinginJaya",
+      "kategori": "Pendingin Ruangan",
+      "relative_url": "produk/ac-split-standar-05-pk-dinginjaya.html",
+      "harga_bawah": 2745000,
+      "harga_rata_rata": 3015000,
+      "harga_atas": 3305000,
+      "seller_count": 5,
+      "offers": [
+        {
+          "seller_name": "Sumber Makmur Teknik",
+          "seller_city": "Malang",
+          "rating": "4.6",
+          "stock_label": "Stok terbatas",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 2745000
+        },
+        {
+          "seller_name": "Sentra Listrik & Home",
+          "seller_city": "Surabaya",
+          "rating": "4.8",
+          "stock_label": "Tersedia",
+          "delivery_note": "Estimasi 1-2 hari",
+          "price_idr": 2875000
+        },
+        {
+          "seller_name": "Prima Karya Gadget",
+          "seller_city": "Jakarta",
+          "rating": "4.9",
+          "stock_label": "Tersedia",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 3010000
+        },
+        {
+          "seller_name": "Jaya Abadi Home Tech",
+          "seller_city": "Bekasi",
+          "rating": "4.6",
+          "stock_label": "Tersedia",
+          "delivery_note": "Estimasi 1-2 hari",
+          "price_idr": 3140000
+        },
+        {
+          "seller_name": "Gudang Elektronik Nusantara",
+          "seller_city": "Jakarta",
+          "rating": "4.9",
+          "stock_label": "Tersedia",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 3305000
+        }
+      ]
+    },
+    {
+      "mpn_code": "DJ-AC10INV",
+      "nama_produk": "AC Split Inverter 1 PK Hemat Daya",
+      "merek": "DinginJaya",
+      "kategori": "Pendingin Ruangan",
+      "relative_url": "produk/ac-split-inverter-1-pk-hemat-daya-dinginjaya.html",
+      "harga_bawah": 4095000,
+      "harga_rata_rata": 4504000,
+      "harga_atas": 4940000,
+      "seller_count": 5,
+      "offers": [
+        {
+          "seller_name": "Surya Mandiri Appliance",
+          "seller_city": "Semarang",
+          "rating": "4.8",
+          "stock_label": "Stok terbatas",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 4095000
+        },
+        {
+          "seller_name": "Cahaya Niaga Digital",
+          "seller_city": "Tangerang",
+          "rating": "4.7",
+          "stock_label": "Tersedia",
+          "delivery_note": "Estimasi 1-2 hari",
+          "price_idr": 4295000
+        },
+        {
+          "seller_name": "Indah Perkasa Elektronika",
+          "seller_city": "Jakarta",
+          "rating": "4.8",
+          "stock_label": "Tersedia",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 4495000
+        },
+        {
+          "seller_name": "Mega Elektronika Official",
+          "seller_city": "Bandung",
+          "rating": "4.9",
+          "stock_label": "Tersedia",
+          "delivery_note": "Estimasi 1-2 hari",
+          "price_idr": 4695000
+        },
+        {
+          "seller_name": "Bintang Timur Elektronik",
+          "seller_city": "Surabaya",
+          "rating": "4.7",
+          "stock_label": "Tersedia",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 4940000
+        }
+      ]
+    },
+    {
+      "mpn_code": "KH-COOL10L",
+      "nama_produk": "Air Cooler Portable Tangki 10L",
+      "merek": "KaryaHome",
+      "kategori": "Pendingin Ruangan",
+      "relative_url": "produk/air-cooler-portable-tangki-10l-karyahome.html",
+      "harga_bawah": 1155000,
+      "harga_rata_rata": 1271000,
+      "harga_atas": 1395000,
+      "seller_count": 5,
+      "offers": [
+        {
+          "seller_name": "Kencana Electric Store",
+          "seller_city": "Bandung",
+          "rating": "4.7",
+          "stock_label": "Stok terbatas",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 1155000
+        },
+        {
+          "seller_name": "Indah Perkasa Elektronika",
+          "seller_city": "Jakarta",
+          "rating": "4.8",
+          "stock_label": "Tersedia",
+          "delivery_note": "Estimasi 1-2 hari",
+          "price_idr": 1210000
+        },
+        {
+          "seller_name": "Sentra Listrik & Home",
+          "seller_city": "Surabaya",
+          "rating": "4.8",
+          "stock_label": "Tersedia",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 1270000
+        },
+        {
+          "seller_name": "Mitra Distribusi Elektronik",
+          "seller_city": "Sidoarjo",
+          "rating": "4.8",
+          "stock_label": "Tersedia",
+          "delivery_note": "Estimasi 1-2 hari",
+          "price_idr": 1325000
+        },
+        {
+          "seller_name": "Cahaya Niaga Digital",
+          "seller_city": "Tangerang",
+          "rating": "4.7",
+          "stock_label": "Tersedia",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 1395000
+        }
+      ]
+    },
+    {
+      "mpn_code": "KH-FAN16R",
+      "nama_produk": "Kipas Angin Berdiri 16 Inci Remote",
+      "merek": "KaryaHome",
+      "kategori": "Pendingin Ruangan",
+      "relative_url": "produk/kipas-angin-berdiri-16-inci-remote-karyahome.html",
+      "harga_bawah": 430000,
+      "harga_rata_rata": 471000,
+      "harga_atas": 515000,
+      "seller_count": 5,
+      "offers": [
+        {
+          "seller_name": "Gudang Elektronik Nusantara",
+          "seller_city": "Jakarta",
+          "rating": "4.9",
+          "stock_label": "Stok terbatas",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 430000
+        },
+        {
+          "seller_name": "Sentra Listrik & Home",
+          "seller_city": "Surabaya",
+          "rating": "4.8",
+          "stock_label": "Tersedia",
+          "delivery_note": "Estimasi 1-2 hari",
+          "price_idr": 450000
+        },
+        {
+          "seller_name": "Jaya Abadi Home Tech",
+          "seller_city": "Bekasi",
+          "rating": "4.6",
+          "stock_label": "Tersedia",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 470000
+        },
+        {
+          "seller_name": "Cahaya Niaga Digital",
+          "seller_city": "Tangerang",
+          "rating": "4.7",
+          "stock_label": "Tersedia",
+          "delivery_note": "Estimasi 1-2 hari",
+          "price_idr": 490000
+        },
+        {
+          "seller_name": "Indah Perkasa Elektronika",
+          "seller_city": "Jakarta",
+          "rating": "4.8",
+          "stock_label": "Tersedia",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 515000
+        }
+      ]
+    },
+    {
+      "mpn_code": "KH-RC18DIG",
+      "nama_produk": "Rice Cooker Digital 1.8 Liter",
+      "merek": "KaryaHome",
+      "kategori": "Peralatan Dapur",
+      "relative_url": "produk/rice-cooker-digital-18-liter-karyahome.html",
+      "harga_bawah": 600000,
+      "harga_rata_rata": 657000,
+      "harga_atas": 720000,
+      "seller_count": 5,
+      "offers": [
+        {
+          "seller_name": "Indah Perkasa Elektronika",
+          "seller_city": "Jakarta",
+          "rating": "4.8",
+          "stock_label": "Stok terbatas",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 600000
+        },
+        {
+          "seller_name": "Surya Mandiri Appliance",
+          "seller_city": "Semarang",
+          "rating": "4.8",
+          "stock_label": "Tersedia",
+          "delivery_note": "Estimasi 1-2 hari",
+          "price_idr": 625000
+        },
+        {
+          "seller_name": "Prima Karya Gadget",
+          "seller_city": "Jakarta",
+          "rating": "4.9",
+          "stock_label": "Tersedia",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 655000
+        },
+        {
+          "seller_name": "Gudang Elektronik Nusantara",
+          "seller_city": "Jakarta",
+          "rating": "4.9",
+          "stock_label": "Tersedia",
+          "delivery_note": "Estimasi 1-2 hari",
+          "price_idr": 685000
+        },
+        {
+          "seller_name": "Jaya Abadi Home Tech",
+          "seller_city": "Bekasi",
+          "rating": "4.6",
+          "stock_label": "Tersedia",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 720000
+        }
+      ]
+    },
+    {
+      "mpn_code": "KH-DP1800",
+      "nama_produk": "Kompor Induksi Satu Tungku 1800W",
+      "merek": "KaryaHome",
+      "kategori": "Peralatan Dapur",
+      "relative_url": "produk/kompor-induksi-satu-tungku-1800w-karyahome.html",
+      "harga_bawah": 685000,
+      "harga_rata_rata": 753000,
+      "harga_atas": 825000,
+      "seller_count": 5,
+      "offers": [
+        {
+          "seller_name": "Sentra Listrik & Home",
+          "seller_city": "Surabaya",
+          "rating": "4.8",
+          "stock_label": "Stok terbatas",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 685000
+        },
+        {
+          "seller_name": "Indah Perkasa Elektronika",
+          "seller_city": "Jakarta",
+          "rating": "4.8",
+          "stock_label": "Tersedia",
+          "delivery_note": "Estimasi 1-2 hari",
+          "price_idr": 720000
+        },
+        {
+          "seller_name": "Kencana Electric Store",
+          "seller_city": "Bandung",
+          "rating": "4.7",
+          "stock_label": "Tersedia",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 750000
+        },
+        {
+          "seller_name": "Mitra Distribusi Elektronik",
+          "seller_city": "Sidoarjo",
+          "rating": "4.8",
+          "stock_label": "Tersedia",
+          "delivery_note": "Estimasi 1-2 hari",
+          "price_idr": 785000
+        },
+        {
+          "seller_name": "Bintang Timur Elektronik",
+          "seller_city": "Surabaya",
+          "rating": "4.7",
+          "stock_label": "Tersedia",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 825000
+        }
+      ]
+    },
+    {
+      "mpn_code": "KH-MW20DIG",
+      "nama_produk": "Microwave Oven 20 Liter Digital",
+      "merek": "KaryaHome",
+      "kategori": "Peralatan Dapur",
+      "relative_url": "produk/microwave-oven-20-liter-digital-karyahome.html",
+      "harga_bawah": 1285000,
+      "harga_rata_rata": 1411000,
+      "harga_atas": 1545000,
+      "seller_count": 5,
+      "offers": [
+        {
+          "seller_name": "Kencana Electric Store",
+          "seller_city": "Bandung",
+          "rating": "4.7",
+          "stock_label": "Stok terbatas",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 1285000
+        },
+        {
+          "seller_name": "Prima Karya Gadget",
+          "seller_city": "Jakarta",
+          "rating": "4.9",
+          "stock_label": "Tersedia",
+          "delivery_note": "Estimasi 1-2 hari",
+          "price_idr": 1345000
+        },
+        {
+          "seller_name": "Mitra Distribusi Elektronik",
+          "seller_city": "Sidoarjo",
+          "rating": "4.8",
+          "stock_label": "Tersedia",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 1410000
+        },
+        {
+          "seller_name": "Gudang Elektronik Nusantara",
+          "seller_city": "Jakarta",
+          "rating": "4.9",
+          "stock_label": "Tersedia",
+          "delivery_note": "Estimasi 1-2 hari",
+          "price_idr": 1470000
+        },
+        {
+          "seller_name": "Indah Perkasa Elektronika",
+          "seller_city": "Jakarta",
+          "rating": "4.8",
+          "stock_label": "Tersedia",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 1545000
+        }
+      ]
+    },
+    {
+      "mpn_code": "NT-AF45NS",
+      "nama_produk": "Air Fryer 4.5 Liter Non-Stick",
+      "merek": "NusaTech",
+      "kategori": "Peralatan Dapur",
+      "relative_url": "produk/air-fryer-45-liter-non-stick-nusatech.html",
+      "harga_bawah": 865000,
+      "harga_rata_rata": 951000,
+      "harga_atas": 1045000,
+      "seller_count": 5,
+      "offers": [
+        {
+          "seller_name": "Prima Karya Gadget",
+          "seller_city": "Jakarta",
+          "rating": "4.9",
+          "stock_label": "Stok terbatas",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 865000
+        },
+        {
+          "seller_name": "Jaya Abadi Home Tech",
+          "seller_city": "Bekasi",
+          "rating": "4.6",
+          "stock_label": "Tersedia",
+          "delivery_note": "Estimasi 1-2 hari",
+          "price_idr": 905000
+        },
+        {
+          "seller_name": "Sumber Makmur Teknik",
+          "seller_city": "Malang",
+          "rating": "4.6",
+          "stock_label": "Tersedia",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 950000
+        },
+        {
+          "seller_name": "Gudang Elektronik Nusantara",
+          "seller_city": "Jakarta",
+          "rating": "4.9",
+          "stock_label": "Tersedia",
+          "delivery_note": "Estimasi 1-2 hari",
+          "price_idr": 990000
+        },
+        {
+          "seller_name": "Indah Perkasa Elektronika",
+          "seller_city": "Jakarta",
+          "rating": "4.8",
+          "stock_label": "Tersedia",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 1045000
+        }
+      ]
+    },
+    {
+      "mpn_code": "DJ-MK210NF",
+      "nama_produk": "Kulkas 2 Pintu No-Frost 210L",
+      "merek": "DinginJaya",
+      "kategori": "Mesin Cuci & Kulkas",
+      "relative_url": "produk/kulkas-2-pintu-no-frost-210l-dinginjaya.html",
+      "harga_bawah": 3220000,
+      "harga_rata_rata": 3539000,
+      "harga_atas": 3880000,
+      "seller_count": 5,
+      "offers": [
+        {
+          "seller_name": "Cahaya Niaga Digital",
+          "seller_city": "Tangerang",
+          "rating": "4.7",
+          "stock_label": "Stok terbatas",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 3220000
+        },
+        {
+          "seller_name": "Prima Karya Gadget",
+          "seller_city": "Jakarta",
+          "rating": "4.9",
+          "stock_label": "Tersedia",
+          "delivery_note": "Estimasi 1-2 hari",
+          "price_idr": 3375000
+        },
+        {
+          "seller_name": "Bintang Timur Elektronik",
+          "seller_city": "Surabaya",
+          "rating": "4.7",
+          "stock_label": "Tersedia",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 3530000
+        },
+        {
+          "seller_name": "Mitra Distribusi Elektronik",
+          "seller_city": "Sidoarjo",
+          "rating": "4.8",
+          "stock_label": "Tersedia",
+          "delivery_note": "Estimasi 1-2 hari",
+          "price_idr": 3690000
+        },
+        {
+          "seller_name": "Surya Mandiri Appliance",
+          "seller_city": "Semarang",
+          "rating": "4.8",
+          "stock_label": "Tersedia",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 3880000
+        }
+      ]
+    },
+    {
+      "mpn_code": "DJ-MK320I",
+      "nama_produk": "Kulkas Inverter 2 Pintu 320L",
+      "merek": "DinginJaya",
+      "kategori": "Mesin Cuci & Kulkas",
+      "relative_url": "produk/kulkas-inverter-2-pintu-320l-dinginjaya.html",
+      "harga_bawah": 4815000,
+      "harga_rata_rata": 5293000,
+      "harga_atas": 5800000,
+      "seller_count": 5,
+      "offers": [
+        {
+          "seller_name": "Sumber Makmur Teknik",
+          "seller_city": "Malang",
+          "rating": "4.6",
+          "stock_label": "Stok terbatas",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 4815000
+        },
+        {
+          "seller_name": "Mitra Distribusi Elektronik",
+          "seller_city": "Sidoarjo",
+          "rating": "4.8",
+          "stock_label": "Tersedia",
+          "delivery_note": "Estimasi 1-2 hari",
+          "price_idr": 5050000
+        },
+        {
+          "seller_name": "Surya Mandiri Appliance",
+          "seller_city": "Semarang",
+          "rating": "4.8",
+          "stock_label": "Tersedia",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 5285000
+        },
+        {
+          "seller_name": "Jaya Abadi Home Tech",
+          "seller_city": "Bekasi",
+          "rating": "4.6",
+          "stock_label": "Tersedia",
+          "delivery_note": "Estimasi 1-2 hari",
+          "price_idr": 5515000
+        },
+        {
+          "seller_name": "Bintang Timur Elektronik",
+          "seller_city": "Surabaya",
+          "rating": "4.7",
+          "stock_label": "Tersedia",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 5800000
+        }
+      ]
+    },
+    {
+      "mpn_code": "KH-WM8TOP",
+      "nama_produk": "Mesin Cuci Top Loading 8 Kg",
+      "merek": "KaryaHome",
+      "kategori": "Mesin Cuci & Kulkas",
+      "relative_url": "produk/mesin-cuci-top-loading-8-kg-karyahome.html",
+      "harga_bawah": 2465000,
+      "harga_rata_rata": 2711000,
+      "harga_atas": 2975000,
+      "seller_count": 5,
+      "offers": [
+        {
+          "seller_name": "Jaya Abadi Home Tech",
+          "seller_city": "Bekasi",
+          "rating": "4.6",
+          "stock_label": "Stok terbatas",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 2465000
+        },
+        {
+          "seller_name": "Cahaya Niaga Digital",
+          "seller_city": "Tangerang",
+          "rating": "4.7",
+          "stock_label": "Tersedia",
+          "delivery_note": "Estimasi 1-2 hari",
+          "price_idr": 2585000
+        },
+        {
+          "seller_name": "Mitra Distribusi Elektronik",
+          "seller_city": "Sidoarjo",
+          "rating": "4.8",
+          "stock_label": "Tersedia",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 2705000
+        },
+        {
+          "seller_name": "Gudang Elektronik Nusantara",
+          "seller_city": "Jakarta",
+          "rating": "4.9",
+          "stock_label": "Tersedia",
+          "delivery_note": "Estimasi 1-2 hari",
+          "price_idr": 2825000
+        },
+        {
+          "seller_name": "Mega Elektronika Official",
+          "seller_city": "Bandung",
+          "rating": "4.9",
+          "stock_label": "Tersedia",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 2975000
+        }
+      ]
+    },
+    {
+      "mpn_code": "NT-WM9FRT",
+      "nama_produk": "Mesin Cuci Front Loading Inverter 9 Kg",
+      "merek": "NusaTech",
+      "kategori": "Mesin Cuci & Kulkas",
+      "relative_url": "produk/mesin-cuci-front-loading-inverter-9-kg-nusatech.html",
+      "harga_bawah": 4950000,
+      "harga_rata_rata": 5441000,
+      "harga_atas": 5965000,
+      "seller_count": 5,
+      "offers": [
+        {
+          "seller_name": "Jaya Abadi Home Tech",
+          "seller_city": "Bekasi",
+          "rating": "4.6",
+          "stock_label": "Stok terbatas",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 4950000
+        },
+        {
+          "seller_name": "Surya Mandiri Appliance",
+          "seller_city": "Semarang",
+          "rating": "4.8",
+          "stock_label": "Tersedia",
+          "delivery_note": "Estimasi 1-2 hari",
+          "price_idr": 5190000
+        },
+        {
+          "seller_name": "Sentra Listrik & Home",
+          "seller_city": "Surabaya",
+          "rating": "4.8",
+          "stock_label": "Tersedia",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 5430000
+        },
+        {
+          "seller_name": "Kencana Electric Store",
+          "seller_city": "Bandung",
+          "rating": "4.7",
+          "stock_label": "Tersedia",
+          "delivery_note": "Estimasi 1-2 hari",
+          "price_idr": 5670000
+        },
+        {
+          "seller_name": "Sumber Makmur Teknik",
+          "seller_city": "Malang",
+          "rating": "4.6",
+          "stock_label": "Tersedia",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 5965000
+        }
+      ]
+    },
+    {
+      "mpn_code": "NT-LP14I5",
+      "nama_produk": "Laptop Kerja 14 Inci Core i5 16GB/512GB",
+      "merek": "NusaTech",
+      "kategori": "Laptop & Komputasi",
+      "relative_url": "produk/laptop-kerja-14-inci-core-i5-16gb-512gb-nusatech.html",
+      "harga_bawah": 7670000,
+      "harga_rata_rata": 8431000,
+      "harga_atas": 9240000,
+      "seller_count": 5,
+      "offers": [
+        {
+          "seller_name": "Cahaya Niaga Digital",
+          "seller_city": "Tangerang",
+          "rating": "4.7",
+          "stock_label": "Stok terbatas",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 7670000
+        },
+        {
+          "seller_name": "Sentra Listrik & Home",
+          "seller_city": "Surabaya",
+          "rating": "4.8",
+          "stock_label": "Tersedia",
+          "delivery_note": "Estimasi 1-2 hari",
+          "price_idr": 8045000
+        },
+        {
+          "seller_name": "Kencana Electric Store",
+          "seller_city": "Bandung",
+          "rating": "4.7",
+          "stock_label": "Tersedia",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 8415000
+        },
+        {
+          "seller_name": "Gudang Elektronik Nusantara",
+          "seller_city": "Jakarta",
+          "rating": "4.9",
+          "stock_label": "Tersedia",
+          "delivery_note": "Estimasi 1-2 hari",
+          "price_idr": 8785000
+        },
+        {
+          "seller_name": "Mitra Distribusi Elektronik",
+          "seller_city": "Sidoarjo",
+          "rating": "4.8",
+          "stock_label": "Tersedia",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 9240000
+        }
+      ]
+    },
+    {
+      "mpn_code": "LP-MON24FHD",
+      "nama_produk": "Monitor IPS 24 Inci 100Hz Full HD",
+      "merek": "LayarPrima",
+      "kategori": "Laptop & Komputasi",
+      "relative_url": "produk/monitor-ips-24-inci-100hz-full-hd-layarprima.html",
+      "harga_bawah": 1510000,
+      "harga_rata_rata": 1660000,
+      "harga_atas": 1820000,
+      "seller_count": 5,
+      "offers": [
+        {
+          "seller_name": "Kencana Electric Store",
+          "seller_city": "Bandung",
+          "rating": "4.7",
+          "stock_label": "Stok terbatas",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 1510000
+        },
+        {
+          "seller_name": "Mega Elektronika Official",
+          "seller_city": "Bandung",
+          "rating": "4.9",
+          "stock_label": "Tersedia",
+          "delivery_note": "Estimasi 1-2 hari",
+          "price_idr": 1585000
+        },
+        {
+          "seller_name": "Gudang Elektronik Nusantara",
+          "seller_city": "Jakarta",
+          "rating": "4.9",
+          "stock_label": "Tersedia",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 1655000
+        },
+        {
+          "seller_name": "Sumber Makmur Teknik",
+          "seller_city": "Malang",
+          "rating": "4.6",
+          "stock_label": "Tersedia",
+          "delivery_note": "Estimasi 1-2 hari",
+          "price_idr": 1730000
+        },
+        {
+          "seller_name": "Prima Karya Gadget",
+          "seller_city": "Jakarta",
+          "rating": "4.9",
+          "stock_label": "Tersedia",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 1820000
+        }
+      ]
+    },
+    {
+      "mpn_code": "NT-PRN310W",
+      "nama_produk": "Printer Ink Tank All-in-One Wi-Fi",
+      "merek": "NusaTech",
+      "kategori": "Laptop & Komputasi",
+      "relative_url": "produk/printer-ink-tank-all-in-one-wifi-nusatech.html",
+      "harga_bawah": 2385000,
+      "harga_rata_rata": 2624000,
+      "harga_atas": 2875000,
+      "seller_count": 5,
+      "offers": [
+        {
+          "seller_name": "Prima Karya Gadget",
+          "seller_city": "Jakarta",
+          "rating": "4.9",
+          "stock_label": "Stok terbatas",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 2385000
+        },
+        {
+          "seller_name": "Surya Mandiri Appliance",
+          "seller_city": "Semarang",
+          "rating": "4.8",
+          "stock_label": "Tersedia",
+          "delivery_note": "Estimasi 1-2 hari",
+          "price_idr": 2505000
+        },
+        {
+          "seller_name": "Sumber Makmur Teknik",
+          "seller_city": "Malang",
+          "rating": "4.6",
+          "stock_label": "Tersedia",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 2620000
+        },
+        {
+          "seller_name": "Mega Elektronika Official",
+          "seller_city": "Bandung",
+          "rating": "4.9",
+          "stock_label": "Tersedia",
+          "delivery_note": "Estimasi 1-2 hari",
+          "price_idr": 2735000
+        },
+        {
+          "seller_name": "Mitra Distribusi Elektronik",
+          "seller_city": "Sidoarjo",
+          "rating": "4.8",
+          "stock_label": "Tersedia",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 2875000
+        }
+      ]
+    },
+    {
+      "mpn_code": "AP-AX1800",
+      "nama_produk": "Router Wi-Fi 6 Dual Band AX1800",
+      "merek": "ArusPro",
+      "kategori": "Laptop & Komputasi",
+      "relative_url": "produk/router-wifi-6-dual-band-ax1800-aruspro.html",
+      "harga_bawah": 690000,
+      "harga_rata_rata": 757000,
+      "harga_atas": 830000,
+      "seller_count": 5,
+      "offers": [
+        {
+          "seller_name": "Kencana Electric Store",
+          "seller_city": "Bandung",
+          "rating": "4.7",
+          "stock_label": "Stok terbatas",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 690000
+        },
+        {
+          "seller_name": "Bintang Timur Elektronik",
+          "seller_city": "Surabaya",
+          "rating": "4.7",
+          "stock_label": "Tersedia",
+          "delivery_note": "Estimasi 1-2 hari",
+          "price_idr": 720000
+        },
+        {
+          "seller_name": "Surya Mandiri Appliance",
+          "seller_city": "Semarang",
+          "rating": "4.8",
+          "stock_label": "Tersedia",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 755000
+        },
+        {
+          "seller_name": "Sumber Makmur Teknik",
+          "seller_city": "Malang",
+          "rating": "4.6",
+          "stock_label": "Tersedia",
+          "delivery_note": "Estimasi 1-2 hari",
+          "price_idr": 790000
+        },
+        {
+          "seller_name": "Sentra Listrik & Home",
+          "seller_city": "Surabaya",
+          "rating": "4.8",
+          "stock_label": "Tersedia",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 830000
+        }
+      ]
+    },
+    {
+      "mpn_code": "VL-UPS650",
+      "nama_produk": "UPS 650VA Backup Listrik Kantor",
+      "merek": "Voltara",
+      "kategori": "Aksesori & Kelistrikan",
+      "relative_url": "produk/ups-650va-backup-listrik-kantor-voltara.html",
+      "harga_bawah": 725000,
+      "harga_rata_rata": 799000,
+      "harga_atas": 875000,
+      "seller_count": 5,
+      "offers": [
+        {
+          "seller_name": "Jaya Abadi Home Tech",
+          "seller_city": "Bekasi",
+          "rating": "4.6",
+          "stock_label": "Stok terbatas",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 725000
+        },
+        {
+          "seller_name": "Prima Karya Gadget",
+          "seller_city": "Jakarta",
+          "rating": "4.9",
+          "stock_label": "Tersedia",
+          "delivery_note": "Estimasi 1-2 hari",
+          "price_idr": 760000
+        },
+        {
+          "seller_name": "Sumber Makmur Teknik",
+          "seller_city": "Malang",
+          "rating": "4.6",
+          "stock_label": "Tersedia",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 800000
+        },
+        {
+          "seller_name": "Indah Perkasa Elektronika",
+          "seller_city": "Jakarta",
+          "rating": "4.8",
+          "stock_label": "Tersedia",
+          "delivery_note": "Estimasi 1-2 hari",
+          "price_idr": 835000
+        },
+        {
+          "seller_name": "Surya Mandiri Appliance",
+          "seller_city": "Semarang",
+          "rating": "4.8",
+          "stock_label": "Tersedia",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 875000
+        }
+      ]
+    },
+    {
+      "mpn_code": "VL-STV1000",
+      "nama_produk": "Stabilizer Tegangan 1000VA Digital",
+      "merek": "Voltara",
+      "kategori": "Aksesori & Kelistrikan",
+      "relative_url": "produk/stabilizer-tegangan-1000va-digital-voltara.html",
+      "harga_bawah": 545000,
+      "harga_rata_rata": 600000,
+      "harga_atas": 660000,
+      "seller_count": 5,
+      "offers": [
+        {
+          "seller_name": "Surya Mandiri Appliance",
+          "seller_city": "Semarang",
+          "rating": "4.8",
+          "stock_label": "Stok terbatas",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 545000
+        },
+        {
+          "seller_name": "Kencana Electric Store",
+          "seller_city": "Bandung",
+          "rating": "4.7",
+          "stock_label": "Tersedia",
+          "delivery_note": "Estimasi 1-2 hari",
+          "price_idr": 570000
+        },
+        {
+          "seller_name": "Sumber Makmur Teknik",
+          "seller_city": "Malang",
+          "rating": "4.6",
+          "stock_label": "Tersedia",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 600000
+        },
+        {
+          "seller_name": "Mega Elektronika Official",
+          "seller_city": "Bandung",
+          "rating": "4.9",
+          "stock_label": "Tersedia",
+          "delivery_note": "Estimasi 1-2 hari",
+          "price_idr": 625000
+        },
+        {
+          "seller_name": "Jaya Abadi Home Tech",
+          "seller_city": "Bekasi",
+          "rating": "4.6",
+          "stock_label": "Tersedia",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 660000
+        }
+      ]
+    },
+    {
+      "mpn_code": "VL-SRG6L",
+      "nama_produk": "Stop Kontak 6 Lubang Surge Protector",
+      "merek": "Voltara",
+      "kategori": "Aksesori & Kelistrikan",
+      "relative_url": "produk/stop-kontak-6-lubang-surge-protector-voltara.html",
+      "harga_bawah": 165000,
+      "harga_rata_rata": 179000,
+      "harga_atas": 195000,
+      "seller_count": 5,
+      "offers": [
+        {
+          "seller_name": "Cahaya Niaga Digital",
+          "seller_city": "Tangerang",
+          "rating": "4.7",
+          "stock_label": "Stok terbatas",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 165000
+        },
+        {
+          "seller_name": "Surya Mandiri Appliance",
+          "seller_city": "Semarang",
+          "rating": "4.8",
+          "stock_label": "Tersedia",
+          "delivery_note": "Estimasi 1-2 hari",
+          "price_idr": 170000
+        },
+        {
+          "seller_name": "Sentra Listrik & Home",
+          "seller_city": "Surabaya",
+          "rating": "4.8",
+          "stock_label": "Tersedia",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 180000
+        },
+        {
+          "seller_name": "Kencana Electric Store",
+          "seller_city": "Bandung",
+          "rating": "4.7",
+          "stock_label": "Tersedia",
+          "delivery_note": "Estimasi 1-2 hari",
+          "price_idr": 185000
+        },
+        {
+          "seller_name": "Indah Perkasa Elektronika",
+          "seller_city": "Jakarta",
+          "rating": "4.8",
+          "stock_label": "Tersedia",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 195000
+        }
+      ]
+    },
+    {
+      "mpn_code": "AP-HDMI21",
+      "nama_produk": "Kabel HDMI 2.1 Braided 2 Meter",
+      "merek": "ArusPro",
+      "kategori": "Aksesori & Kelistrikan",
+      "relative_url": "produk/kabel-hdmi-21-braided-2-meter-aruspro.html",
+      "harga_bawah": 85000,
+      "harga_rata_rata": 95000,
+      "harga_atas": 105000,
+      "seller_count": 5,
+      "offers": [
+        {
+          "seller_name": "Mega Elektronika Official",
+          "seller_city": "Bandung",
+          "rating": "4.9",
+          "stock_label": "Stok terbatas",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 85000
+        },
+        {
+          "seller_name": "Sentra Listrik & Home",
+          "seller_city": "Surabaya",
+          "rating": "4.8",
+          "stock_label": "Tersedia",
+          "delivery_note": "Estimasi 1-2 hari",
+          "price_idr": 90000
+        },
+        {
+          "seller_name": "Surya Mandiri Appliance",
+          "seller_city": "Semarang",
+          "rating": "4.8",
+          "stock_label": "Tersedia",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 95000
+        },
+        {
+          "seller_name": "Indah Perkasa Elektronika",
+          "seller_city": "Jakarta",
+          "rating": "4.8",
+          "stock_label": "Tersedia",
+          "delivery_note": "Estimasi 1-2 hari",
+          "price_idr": 100000
+        },
+        {
+          "seller_name": "Mitra Distribusi Elektronik",
+          "seller_city": "Sidoarjo",
+          "rating": "4.8",
+          "stock_label": "Tersedia",
+          "delivery_note": "Kirim hari ini",
+          "price_idr": 105000
+        }
+      ]
+    }
+  ]
+}
